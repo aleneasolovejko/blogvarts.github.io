@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Блогвартс — школа блогінгу Альони Соловейко</title>
+<title>Блогвартс — школа блогінгу Alena Solovejko</title>
 <link rel="icon" href="img/ladybug.svg">
 
 
@@ -797,7 +797,7 @@ html{scroll-behavior:smooth}
 .hatfig > img:first-child{animation:hatsway 5s ease-in-out infinite,candleflick 2.4s ease-in-out infinite!important}
 @keyframes candleflick{0%,100%{filter:brightness(1) saturate(1)}30%{filter:brightness(1.12) saturate(1.1)}55%{filter:brightness(.95)}75%{filter:brightness(1.08) saturate(1.05)}}
 
-/* ===== Свіжа типографіка: шрифти Альони (Playfair Display + IBM Plex Sans Light) ===== */
+/* ===== Свіжа типографіка: шрифти Алени (Playfair Display + IBM Plex Sans Light) ===== */
 @font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/playfair-display-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/playfair-display-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/playfair-display-cyrillic-400-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -925,6 +925,66 @@ body,.root,.root p,.root li,.root span,.root a,.root button,.root input,.root la
 .rs-works figcaption{font-size:14px;color:var(--rs-soft);margin-top:8px;line-height:1.45}
 @media (max-width:860px){.rs-works{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.rs-reels img{height:250px}.rs-revs img{height:280px}}
+/* ===== результати v2 ===== */
+.rs-chats{align-items:flex-start}
+.rs-chat{flex:0 0 auto;width:min(340px,82vw);scroll-snap-align:start;border:1px solid var(--rs-gold);border-radius:24px;background:var(--rs-card);padding:20px 18px;display:flex;flex-direction:column;gap:12px}
+.rs-proj b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:20px;color:var(--rs-ink);line-height:1.2}
+.rs-proj span{display:inline-block;margin-top:6px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;border:1px solid var(--rs-gold);color:var(--rs-ink)}
+.rs-what{font-size:14.5px;line-height:1.55;color:var(--rs-soft);margin:0}
+.rs-msgs{display:flex;flex-direction:column;gap:6px;margin-top:4px;padding:14px 12px;border-radius:18px;background:var(--rs-chatbg)}
+.rs-msgs .m{align-self:flex-start;max-width:88%;padding:9px 13px;border-radius:16px 16px 16px 5px;background:#fff;color:#1d1d1f;font-family:-apple-system,"SF Pro Text","Segoe UI",Roboto,sans-serif;font-size:14.5px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.rs-msgs .m.mine{align-self:flex-end;border-radius:16px 16px 5px 16px;background:linear-gradient(180deg,#e6cf9d,#cfaa63);color:#2a1014}
+.rs-msgs .file{display:block;font-size:13px;opacity:.85}
+.rs-msgs .voice{display:block;font-size:12px;color:#2f6fe4;margin-bottom:3px}
+.rs-shot{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rs-gold)}
+.rs-tabs input{position:absolute;opacity:0;pointer-events:none}
+.rs-tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.rs-tabbar label{cursor:pointer;padding:9px 18px;border-radius:999px;border:1px solid var(--rs-gold);font-size:14px;color:var(--rs-ink);transition:background .3s,color .3s}
+#rs-t1:checked~.rs-tabbar label[for=rs-t1],#rs-t2:checked~.rs-tabbar label[for=rs-t2],#rs-t3:checked~.rs-tabbar label[for=rs-t3],#rs-t4:checked~.rs-tabbar label[for=rs-t4]{background:linear-gradient(180deg,#d9bd84,#b48c4c);color:#2a1014;border-color:#c9a35a}
+.rs-panel{display:none;animation:rsfade .6s ease}
+#rs-t1:checked~.p1,#rs-t2:checked~.p2,#rs-t3:checked~.p3,#rs-t4:checked~.p4{display:block}
+.rs-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.rs-grid figure{margin:0}
+.rs-grid img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--rs-gold);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.rs-grid figure:hover img{transform:translateY(-4px) scale(1.02)}
+.rs-grid figcaption{font-size:13px;color:var(--rs-soft);margin-top:6px;line-height:1.4}
+.rs-seg{padding:4px 0 10px;border-bottom:1px solid var(--rs-line);margin-bottom:10px}
+.rs-strong{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:19px!important;color:var(--rs-accent)!important}
+@keyframes rsfade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.rs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* анімація */
+.rs-rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rs-rv.rs-in{opacity:1;transform:none}
+.rs-stats .rs-rv:nth-child(2){transition-delay:.08s}.rs-stats .rs-rv:nth-child(3){transition-delay:.16s}.rs-stats .rs-rv:nth-child(4){transition-delay:.24s}.rs-stats .rs-rv:nth-child(5){transition-delay:.08s}.rs-stats .rs-rv:nth-child(6){transition-delay:.16s}.rs-stats .rs-rv:nth-child(7){transition-delay:.24s}.rs-stats .rs-rv:nth-child(8){transition-delay:.32s}
+.rs-stats div{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.rs-stats div:hover{box-shadow:0 14px 30px -16px rgba(180,140,76,.7)}
+.rs-pill,.rs-case-nums .rs-hl,.rs-acc summary i,.rs-tabbar label{position:relative;overflow:hidden}
+.rs-pill::after,.rs-case-nums .rs-hl::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-130%);animation:rsshine 4.5s ease-in-out infinite}
+@keyframes rsshine{0%,60%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.rs-acc[open] .rs-body{animation:rsfade .6s ease}
+@media (prefers-reduced-motion:reduce){.rs-rv{opacity:1;transform:none;transition:none}.rs-pill::after,.rs-case-nums .rs-hl::after{animation:none}}
+.root{--rs-chatbg:rgba(255,255,255,.06)}
+.root .rs-proj b,.root .rs-sub,.root .rs-strong{font-family:"Playfair Display",Georgia,serif!important;font-weight:400!important}
+.root .rs-msgs .m{font-family:-apple-system,"SF Pro Text","Segoe UI",Roboto,sans-serif!important}
+
+/* ===== правка 21: кола, що світяться, як у референсах ===== */
+.glow-band{background:radial-gradient(ellipse at 50% 0%,#7a2333 0%,#4a0f1a 55%,#2b0810 100%);color:#f6eadb;padding:80px 0 90px;position:relative;overflow:hidden}
+.glow-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(236,212,155,.12),transparent 40%),radial-gradient(circle at 85% 20%,rgba(236,212,155,.10),transparent 35%);pointer-events:none}
+.glow-band .wide{font-family:"Playfair Display",Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.32em;font-size:clamp(30px,5vw,58px);line-height:1.1;text-align:center;color:#f6eadb;margin:0}
+.glow-band .wide-sub{display:block;text-align:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;color:#ecd49b;font-size:clamp(20px,2.6vw,30px);letter-spacing:.04em;margin:10px 0 50px}
+.glow-flow{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0}
+.glow-flow .g{width:clamp(130px,17vw,190px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;padding:18px;border:1px solid rgba(236,212,155,.55);background:radial-gradient(circle,rgba(236,212,155,.10),transparent 70%);font-size:clamp(11px,1.2vw,13.5px);letter-spacing:.14em;text-transform:uppercase;color:#f6eadb;line-height:1.4;position:relative}
+.glow-flow .g.on{border-color:#ecd49b;background:radial-gradient(circle,rgba(255,236,190,.55) 0%,rgba(236,212,155,.22) 40%,rgba(91,21,33,.0) 72%);box-shadow:0 0 60px 6px rgba(236,212,155,.45),inset 0 0 40px rgba(255,240,210,.35);color:#fff;animation:gpulse 3.2s ease-in-out infinite}
+.glow-flow .ln{width:clamp(24px,5vw,70px);height:1px;background:linear-gradient(90deg,rgba(236,212,155,.2),#ecd49b,rgba(236,212,155,.2));position:relative}
+.glow-flow .ln::after{content:"";position:absolute;right:-1px;top:-3px;border-left:6px solid #ecd49b;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+@keyframes gpulse{0%,100%{box-shadow:0 0 40px 4px rgba(236,212,155,.35),inset 0 0 30px rgba(255,240,210,.25)}50%{box-shadow:0 0 80px 14px rgba(236,212,155,.6),inset 0 0 50px rgba(255,240,210,.45)}}
+.glow-quote{max-width:640px;margin:46px auto 0;text-align:center;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,28px);color:#f6eadb;line-height:1.4}
+.glow-quote::before{content:"“";display:block;font-size:64px;line-height:.6;color:#ecd49b;margin-bottom:8px}
+@media (max-width:700px){.glow-flow{flex-direction:column}.glow-flow .ln{width:1px;height:28px;background:linear-gradient(180deg,rgba(236,212,155,.2),#ecd49b,rgba(236,212,155,.2))}.glow-flow .ln::after{right:-3px;top:auto;bottom:-1px;border-left:3.5px solid transparent;border-right:3.5px solid transparent;border-top:6px solid #ecd49b;border-bottom:0}}
+@media (prefers-reduced-motion:reduce){.glow-flow .g.on{animation:none}}
+.rs-grid .vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--rs-gold);background:#111}
+.rs-an img{height:300px;background:#111}
+.rs-an figure{width:min-content}.rs-an figcaption{font-size:13px;color:var(--rs-soft);margin-top:6px;white-space:normal}
 </style>
 
 </head><body style="margin:0">
@@ -1227,16 +1287,16 @@ body,.root,.root p,.root li,.root span,.root a,.root button,.root input,.root la
       <div style="display: flex; flex-direction: column; gap: 22px">
         <div class="label">Кейс</div>
         <h2 class="h2" style="text-align: left">6 відео, 4 тижні і&nbsp;<span class="gold">$7&nbsp;500</span></h2>
-        <p class="lead">Це був перший запуск курсу клієнтки, і ми йшли на нього з чіткою стратегією. Розібрали болі її аудиторії, визначили, яку задачу виконує кожне відео, і&nbsp;написали 6&nbsp;сценаріїв, які вели людей від першого перегляду до заявки. За 4 тижні без реклами нам написали 56 людей, а&nbsp;6&nbsp;з&nbsp;них купили курс по $1&nbsp;250!</p>
+        <p class="lead">Це був запуск офлайн-навчання експерта з нуля, і я йшла на нього з чіткою стратегією. Я розібрала болі аудиторії, визначила, яку задачу виконує кожне відео, і&nbsp;написала 6&nbsp;сценаріїв, які вели людей від першого перегляду до заявки. За 4 тижні без реклами прийшло 56 заявок, а&nbsp;6&nbsp;людей купили місце по $1&nbsp;250!</p>
         <div style="display: flex; flex-wrap: wrap; gap: 14px">
           <div class="stat" style="flex: 1 1 150px"><b class="gold">+56</b><span>людей написали самі</span></div>
           <div class="stat" style="flex: 1 1 150px"><b class="gold">11%</b><span>з них оплатили навчання</span></div>
           <div class="stat" style="flex: 1 1 150px"><b class="gold">$7&nbsp;500</b><span>виручки з&nbsp;6&nbsp;відео</span></div>
         </div>
-        <p class="serif" style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 600; color: #F2E7D6">Без реклами, без великої аудиторії, за 4 тижні. У Блогвартсі я покажу тобі ті самі кроки, які ми пройшли з клієнткою</p>
+        <p class="serif" style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 600; color: #F2E7D6">Без реклами, без великої аудиторії, за 4 тижні. У Блогвартсі я покажу тобі ті самі кроки, які я пройшла на цьому запуску</p>
       </div>
       <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px; align-items: center; max-width: 460px; justify-self: center">
-        <div class="tg"><div class="tg-top"><span class="tg-back" aria-hidden="true">‹</span><span class="tg-ava" aria-hidden="true">A</span><div class="tg-who"><b>Alina Hair</b><span>клієнтка · перший запуск курсу</span></div></div><div class="tg-pin"><i aria-hidden="true"></i><div><b>Закріплене повідомлення</b>Запуск курсу · 6 відео</div></div><div class="tg-body"><span class="tg-date">Після запуску</span><div class="tg-msg"><p>Щодо першого запуску курсу ☺️ ти впоралася дуже добре, і з великим ентузіазмом, для мене найважливіше це швидкість 😀</p><p>Тож групу ми набрали, і це хороший результат</p><div class="tg-meta"><span class="tg-react">❤️ 1</span><span class="tg-tick">прочитано</span></div></div></div></div>
+        <div class="tg"><div class="tg-top"><span class="tg-back" aria-hidden="true">‹</span><span class="tg-ava" aria-hidden="true">A</span><div class="tg-who"><b>Alina Hair</b><span>відгук після запуску</span></div></div><div class="tg-pin"><i aria-hidden="true"></i><div><b>Закріплене повідомлення</b>Запуск курсу · 6 відео</div></div><div class="tg-body"><span class="tg-date">Після запуску</span><div class="tg-msg"><p>Щодо першого запуску курсу ☺️ ти впоралася дуже добре, і з великим ентузіазмом, для мене найважливіше це швидкість 😀</p><p>Тож групу ми набрали, і це хороший результат</p><div class="tg-meta"><span class="tg-react">❤️ 1</span><span class="tg-tick">прочитано</span></div></div></div></div>
         <figcaption style="font-size: 14px; color: #BFAF97; text-align: center">Повідомлення клієнтки після запуску, перекладене українською</figcaption>
       </figure>
     </div>
@@ -1378,7 +1438,7 @@ body,.root,.root p,.root li,.root span,.root a,.root button,.root input,.root la
       </div>
       <div class="faqbox" style="max-width: 860px; width: 100%; margin: 0 auto; border-top: 1px solid rgba(214,168,104,.2)"><div class="faqc l" aria-hidden="true"><span class="candle" style="top: 10%"></span><span class="candle s" style="top: 48%; animation-delay: 1.4s"></span><span class="candle" style="top: 82%; animation-delay: 2.6s"></span></div><div class="faqc r" aria-hidden="true"><span class="candle s" style="top: 22%; animation-delay: .7s"></span><span class="candle" style="top: 60%; animation-delay: 2s"></span></div>
         <div class="faq"><h3>«Я не впевнена, що в мене є час»</h3><p>Уроки в записі, тож дивишся їх тоді, коли маєш вільну годину. А зі стратегією ти знімаєш менше відео, бо кожне має свою задачу</p></div>
-        <div class="faq"><h3>«У мене маленький блог»</h3><p>У клієнтки з нашого кейсу блог теж був маленький, і нам вистачило шести відео! Купують ті, хто впізнав себе у твоїх відео, і для цього не потрібні тисячі підписників</p></div>
+        <div class="faq"><h3>«У мене маленький блог»</h3><p>У мого кейсу блог теж був маленький, і мені вистачило шести відео! Купують ті, хто впізнав себе у твоїх відео, і для цього не потрібні тисячі підписників</p></div>
         <div class="faq"><h3>«Я вже пробувала, і не спрацювало»</h3><p>Найчастіше не спрацьовує, коли знімаєш навмання і без плану. Тут у тебе буде стратегія, перевірка домашок і зідзвони, де ми розбираємо саме твій блог</p></div>
         <div class="faq"><h3>«А раптом я не встигну за групою?»</h3><p>Матеріали залишаються з тобою назавжди, тож ти завжди можеш повернутися до будь-якого уроку. А після місяця навчання є ще два тижні супроводу, щоб довести все до результату</p></div>
         <div class="faq"><h3>«Не знаю, який тариф мені потрібен»</h3><p>Напиши мені в директ, і ми разом підберемо факультет під твою ціль і твій час</p></div>
@@ -1386,116 +1446,297 @@ body,.root,.root p,.root li,.root span,.root a,.root button,.root input,.root la
     </div>
   </section>
 
-  <section class="rs" id="results">
+  <section class="glow-band"><div class="wrap"><h2 class="wide">Блогвартс</h2><span class="wide-sub">школа, де блоги починають продавати</span><div class="glow-flow"><div class="g">Спільнота</div><span class="ln"></span><div class="g on">Стратегія</div><span class="ln"></span><div class="g">Практика</div></div><p class="glow-quote">Знімати ти вже вмієш! Бракує системи, яка перетворює перегляди на заявки</p></div></section>
+<section class="rs" id="results">
   <div class="rs-wrap">
-    <div class="rs-head">
+    <div class="rs-head rs-rv">
       <span class="rs-label">Результати</span>
-      <h2 class="rs-title"><span class="rs-first">Що</span> я&nbsp;вже зробила <em>(для клієнтів)</em></h2>
-      <p class="rs-lead">5 років я&nbsp;будувала результати для інших. Тепер мій головний проєкт це&nbsp;я&nbsp;і&nbsp;мій блог, а&nbsp;все, що&nbsp;працювало в&nbsp;клієнтів, я&nbsp;забираю з&nbsp;собою!</p>
+      <h2 class="rs-title"><span class="rs-first">Що</span> я вже зробила <em>(для клієнтів)</em></h2>
+      <p class="rs-lead">5 років я працювала з різними проєктами. Тепер я запускаю власний онлайн-бізнес, а все, що приносило клієнтам перегляди, заявки й гроші, забираю з собою!</p>
     </div>
     <div class="rs-stats">
-      <div><b>5+</b><span>років у&nbsp;контенті й&nbsp;маркетингу</span></div>
-      <div><b>50&nbsp;000+</b><span>підписників набрали клієнтам</span></div>
-      <div><b>200&nbsp;000+</b><span>переходів у&nbsp;профіль від нових потенційних покупців</span></div>
-      <div><b>8 млн+</b><span>переглядів Reels у&nbsp;клієнтів завдяки моїй методиці</span></div>
-      <div><b>5 млн+</b><span>охоплених живих людей</span></div>
-      <div><b>10+</b><span>абсолютно різних ніш</span></div>
-      <div><b>90%+</b><span>проєктів виходять на&nbsp;планові показники вже в&nbsp;перший місяць</span></div>
-      <div><b>3</b><span>ринки: Україна, Чехія і&nbsp;США</span></div>
+      <div class="rs-rv"><b>5+</b><span>років у контенті й маркетингу</span></div>
+      <div class="rs-rv"><b>50 000+</b><span>підписників я набрала клієнтам</span></div>
+      <div class="rs-rv"><b>200 000+</b><span>переходів у профіль від нових потенційних покупців</span></div>
+      <div class="rs-rv"><b>8 млн+</b><span>переглядів Reels у клієнтів завдяки моїй методиці</span></div>
+      <div class="rs-rv"><b>5 млн+</b><span>охоплених живих людей</span></div>
+      <div class="rs-rv"><b>20+</b><span>напрямів і ніш, від б'юті до автосервісу</span></div>
+      <div class="rs-rv"><b>90%+</b><span>проєктів виходять на планові показники вже в перший місяць</span></div>
+      <div class="rs-rv"><b>3</b><span>ринки: Україна, Чехія і США</span></div>
     </div>
-    <div class="rs-case">
-      <div class="rs-case-top">
-        <span class="rs-pill">Кейс</span>
-        <h3>$7&nbsp;500 за&nbsp;4 тижні запуску експерта з&nbsp;нуля</h3>
-        <p>Офлайн-навчання експерта, якого ми&nbsp;запускали з&nbsp;нуля. За&nbsp;4 тижні ми&nbsp;отримали 56 заявок, і&nbsp;6 людей купили місце по&nbsp;$1&nbsp;250!</p>
-      </div>
+
+    <div class="rs-case rs-rv">
+      <span class="rs-pill">Кейс</span>
+      <h3>$7 500 за 4 тижні запуску експерта з нуля</h3>
+      <p>Офлайн-навчання експерта, якого я запускала з нуля. Я розібрала болі його аудиторії, дала кожному відео свою задачу і написала сценарії, які вели людей від першого перегляду до заявки. За 4 тижні прийшло 56 заявок, і 6 людей купили місце по $1 250!</p>
       <div class="rs-case-nums">
-        <div><b>56</b><span>заявок за&nbsp;4 тижні</span></div>
-        <div><b>6</b><span>учнів по&nbsp;$1&nbsp;250</span></div>
-        <div><b>$7&nbsp;500</b><span>виручки з&nbsp;першого запуску</span></div>
-        <div class="rs-hl"><b>до&nbsp;$15&nbsp;000</b><span>потенціал разом з&nbsp;наступним запуском</span></div>
+        <div><b>56</b><span>заявок за 4 тижні</span></div>
+        <div><b>6</b><span>учнів по $1 250</span></div>
+        <div><b>$7 500</b><span>виручки з першого запуску</span></div>
+        <div class="rs-hl"><b>до $15 000</b><span>потенціал разом з наступним запуском</span></div>
       </div>
       <details class="rs-acc">
-        <summary><span>Як&nbsp;ми&nbsp;порахували потенціал</span><i></i></summary>
+        <summary><span>Як я порахувала потенціал</span><i></i></summary>
         <div class="rs-body">
-          <p>Із&nbsp;56 заявок купили 6 людей, це&nbsp;приблизно 11%. Ще&nbsp;50 людей залишилися в&nbsp;базі вже теплими, частину з&nbsp;них ми&nbsp;закрили на&nbsp;наступний потік.</p>
-          <p>Якщо на&nbsp;наступному запуску купить стільки ж, скільки на&nbsp;першому, це&nbsp;ще&nbsp;5–6&nbsp;учнів, тобто від $6&nbsp;250 до $7&nbsp;500. Разом з&nbsp;першим запуском це&nbsp;до&nbsp;$15&nbsp;000 з&nbsp;одних 4 тижнів роботи з&nbsp;контентом.</p>
-          <p class="rs-note">Розрахунок у&nbsp;перспективі за&nbsp;конверсією першого запуску</p>
+          <p>Із 56 заявок купили 6 людей, це приблизно 11%. Ще 50 людей залишилися в базі вже теплими, і частину з них я закрила на наступний потік.</p>
+          <p>Якщо на наступному запуску купить стільки ж, скільки на першому, це ще 5–6 учнів, тобто від $6 250 до $7 500. Разом з першим запуском це до $15 000 з одних 4 тижнів роботи з контентом.</p>
+          <p class="rs-note">Розрахунок у перспективі за конверсією першого запуску</p>
         </div>
       </details>
     </div>
-    <div class="rs-gal">
-      <div class="rs-gal-head"><span class="rs-pill">Вірусні рілс клієнтів</span><p>Автосервіс DriveLab у Празі: рілс, які ми знімали за моєю методикою</p></div>
+
+    <div class="rs-gal rs-rv">
+      <div class="rs-gal-head"><span class="rs-pill">Рілс, які дивляться</span><p>Автосервіс, епіляція, б'юті, ресторани: рілс, які я знімала за своєю методикою в зовсім різних нішах</p></div>
       <div class="rs-strip rs-reels">
-        <figure><img src="cases/reel-1-3m.jpg" alt="Рілс DriveLab, 1,3 млн переглядів" loading="lazy"></figure>
-        <figure><img src="cases/reel-1-2m.jpg" alt="Рілс DriveLab, 1,2 млн переглядів" loading="lazy"></figure>
-        <figure><img src="cases/reel-1-1m.jpg" alt="Рілс DriveLab, 1,1 млн переглядів" loading="lazy"></figure>
-        <figure><img src="cases/reel-1m.jpg" alt="Рілс DriveLab, 1 млн переглядів" loading="lazy"></figure>
-        <figure><img src="cases/reel-691k.jpg" alt="Рілс DriveLab, 691 тис. переглядів" loading="lazy"></figure>
-        <figure><img src="cases/reel-522k.jpg" alt="Рілс DriveLab, 522 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-06.jpg" alt="Рілс для ресторану кебабів, 258 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/reel-1-3m.jpg" alt="Рілс автосервісу DriveLab" loading="lazy"></figure>
+        <figure><img src="cases/reel-336k.jpg" alt="Рілс про епіляцію" loading="lazy"></figure>
+        <figure><img src="cases/reel-1-2m.jpg" alt="Рілс автосервісу DriveLab" loading="lazy"></figure>
+        <figure><img src="cases/reel-113k.jpg" alt="Рілс про воскову депіляцію" loading="lazy"></figure>
+        <figure><img src="cases/reel-1-1m.jpg" alt="Рілс автосервісу DriveLab" loading="lazy"></figure>
+        <figure><img src="cases/reel-27k.jpg" alt="Рілс клініки епіляції чеською" loading="lazy"></figure>
+        <figure><img src="cases/reel-1m.jpg" alt="Рілс автосервісу DriveLab" loading="lazy"></figure>
+        <figure><img src="cases/reel-14k.jpg" alt="Рілс про епіляцію" loading="lazy"></figure>
+        <figure><img src="cases/reel-32k.jpg" alt="Рілс про електроепіляцію" loading="lazy"></figure>
+        <figure><img src="cases/reel-15k.jpg" alt="Рілс про електроепіляцію" loading="lazy"></figure>
+        <figure><img src="cases/reel-10k.jpg" alt="Рілс клініки епіляції" loading="lazy"></figure>
+        <figure><img src="cases/reel-9k.jpg" alt="Рілс для магазину догляду за волоссям" loading="lazy"></figure>
+        <figure><img src="cases/reel-522k.jpg" alt="Рілс автосервісу DriveLab" loading="lazy"></figure>
+        <figure><img src="cases/rl-01.jpg" alt="Рілс для ресторану кебабів, 35,5 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-02.jpg" alt="Рілс для ресторану кебабів, 34,9 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-03.jpg" alt="Рілс для ресторану кебабів, 28 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-04.jpg" alt="Рілс для ресторану кебабів, 17,7 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-05.jpg" alt="Рілс для піцерії, 15 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-07.jpg" alt="Рілс для студії брів, 14,2 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-08.jpg" alt="Рілс для навчання колористів, 29,7 тис. і 16,6 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-09.jpg" alt="Рілс для клініки епіляції, 5 830 переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-17.jpg" alt="Рілс для ресторану кебабів, 11,5 тис. і 22,9 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-18.jpg" alt="Рілс для ресторану кебабів, 18,5 тис., 10,9 тис. і 13 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-14.jpg" alt="Рілс автосервісу, 348 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-15.jpg" alt="Рілс автосервісу, 260 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-13.jpg" alt="Рілс автосервісу, 179 тис. переглядів" loading="lazy"></figure>
+        <figure><img src="cases/rl-16.jpg" alt="Рілс клініки епіляції, 11,3 тис. переглядів" loading="lazy"></figure>
       </div>
       <p class="rs-hint">Гортай вбік →</p>
     </div>
-    <div class="rs-gal">
-      <div class="rs-gal-head"><span class="rs-pill">Відгуки клієнтів</span><p>Що пишуть мої клієнти після стратегії, контенту і перших результатів</p></div>
-      <div class="rs-strip rs-revs">
-        <figure><img src="cases/rev-5.jpg" alt="Відгук клініки епіляції про стратегію" loading="lazy"></figure>
-        <figure><img src="cases/rev-1.jpg" alt="Відгук клієнтки з Чехії" loading="lazy"></figure>
-        <figure><img src="cases/rev-3.jpg" alt="Відгук майстра брів і вій" loading="lazy"></figure>
-        <figure><img src="cases/rev-2.jpg" alt="Відгук клієнтки про швидкість роботи" loading="lazy"></figure>
-        <figure><img src="cases/rev-4.jpg" alt="Перші результати клієнтки: 72,4 тис. переглядів" loading="lazy"></figure>
+
+    <div class="rs-gal rs-rv">
+      <div class="rs-gal-head"><span class="rs-pill">Відгуки клієнтів</span><p>Живі повідомлення моїх клієнтів, без жодних правок</p></div>
+      <div class="rs-strip rs-chats">
+        <article class="rs-chat">
+          <div class="rs-proj"><b>Alina Hair</b><span>Запуск навчання з нуля</span></div>
+          <p class="rs-what">Запустила навчання з нуля: 56 заявок і $7 500 за 4 тижні!</p>
+          <div class="rs-msgs">
+            <div class="m">Щодо першого запуску курсу ☺️ ти впоралася дуже добре, і з великим ентузіазмом, для мене найважливіше це швидкість 😀</div>
+            <div class="m">Тож групу ми набрали, і це хороший результат ❤️</div>
+          </div>
+          <p class="rs-note" style="font-size:12.5px;color:var(--rs-soft);margin:0">Повідомлення перекладене з російської</p>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>Клініка епіляції, Прага</b><span>План, що знімати</span></div>
+          <p class="rs-what">Сторінка клініки не приводила клієнтів. Я розписала, що і як знімати, щоб після відео люди записувались.</p>
+          <div class="rs-msgs">
+            <div class="m mine"><span class="file">epil_clinic_strategy.pdf · 37,1 МБ</span></div>
+            <div class="m">Супер, мені дуже подобається. Дякую дуже ❤️</div>
+          </div>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>Спортивний бренд одягу</b><span>Порядок на сторінці</span></div>
+          <p class="rs-what">Власник роками викладав що попало. Тепер він точно знає, що і коли публікувати.</p>
+          <div class="rs-msgs">
+            <div class="m">Ne vazne dakujem moc! 🙏</div>
+            <div class="m">Super prehladne!</div>
+            <div class="m mine">Snažím se a těším se až tu strategii budeme mít za sebou a budeme moci něco kreativního realizovat 😁</div>
+            <div class="m">🙏🙏🙏 tiez sa moc tesim konecne si tomu dala nejaky system! Fakt som moc rad za to! 🥹</div>
+            <div class="m mine">To jsem rada</div>
+          </div>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>MK Lash &amp; Brow</b><span>Новий формат рілс</span></div>
+          <p class="rs-what">Придумала і зняла новий формат рілс. Оплату скинули ще того ж дня!</p>
+          <div class="rs-msgs">
+            <div class="m">да мне нравится</div>
+            <div class="m">очень нравится</div>
+            <div class="m">прям очень очень 🥰</div>
+            <div class="m">В течении часа тебе оплату скину 🤝</div>
+          </div>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>Клініка епіляції, Прага</b><span>Тексти і швидкість</span></div>
+          <p class="rs-what">До клієнтки пів години, а тексту немає. Я написала його за 5 хвилин!</p>
+          <div class="rs-msgs">
+            <div class="m"><span class="voice">▶︎ 0:15</span>Може все-таки мені допомогти з текстом, тому що залишається тільки в мене пів години до клієнтки…</div>
+            <div class="m mine">Може так?</div>
+            <div class="m"><span class="voice">▶︎ 0:03</span>Супер, дякую. Це було дуже оперативно 🥰</div>
+          </div>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>Клініка епіляції, Прага</b><span>Перші результати в TikTok</span></div>
+          <p class="rs-what">Перші ж відео набрали 72 тис. переглядів!</p>
+          <img class="rs-shot" src="cases/rev-tiles.jpg" alt="72,4 тис. і 12,9 тис. переглядів у TikTok" loading="lazy">
+          <div class="rs-msgs">
+            <div class="m mine">Перші результати 🤍</div>
+            <div class="m mine">+38 підписників в тіктоці</div>
+          </div>
+        </article>
+        <article class="rs-chat">
+          <div class="rs-proj"><b>SKIN 13, Київ</b><span>Логотип і ведення сторінки</span></div>
+          <p class="rs-what">Створила логотип для магазину косметики. Тепер він висить на фасаді!</p>
+          <img class="rs-shot" src="cases/skin13.jpg" alt="Фасад магазину SKIN 13 з логотипом" loading="lazy">
+          <div class="rs-msgs">
+            <div class="m">Доречі!!!</div>
+            <div class="m">Твоїх рук справа ) 😍</div>
+            <div class="m mine">Як гарно 😍😍😍</div>
+          </div>
+        </article>
+      </div>
+      <p class="rs-hint">Гортай вбік →</p>
+    </div>
+
+
+    <div class="rs-gal rs-rv">
+      <div class="rs-gal-head"><span class="rs-pill">Аналітика</span><p>Справжні скріни зі статистики сторінок моїх клієнтів</p></div>
+      <div class="rs-strip rs-an">
+        <figure><img src="cases/an2-01.jpg" alt="881 тис. переглядів одного рілс" loading="lazy"><figcaption>881 тис. переглядів одного рілс</figcaption></figure>
+        <figure><img src="cases/an2-02.jpg" alt="892 тис. переглядів одного рілс" loading="lazy"><figcaption>892 тис. переглядів одного рілс</figcaption></figure>
+        <figure><img src="cases/an2-03.jpg" alt="749 тис. переглядів одного відео в TikTok" loading="lazy"><figcaption>749 тис. переглядів одного відео в TikTok</figcaption></figure>
+        <figure><img src="cases/an2-04.jpg" alt="500 тис. переглядів сторінки за місяць" loading="lazy"><figcaption>500 тис. переглядів сторінки за місяць</figcaption></figure>
+        <figure><img src="cases/an2-05.jpg" alt="479 тис. переглядів сторінки за місяць" loading="lazy"><figcaption>479 тис. переглядів сторінки за місяць</figcaption></figure>
+        <figure><img src="cases/an2-06.jpg" alt="697 тис. людей побачили одне відео" loading="lazy"><figcaption>697 тис. людей побачили одне відео</figcaption></figure>
+        <figure><img src="cases/an2-07.jpg" alt="108 тис. переглядів і 3 400 репостів" loading="lazy"><figcaption>108 тис. переглядів і 3 400 репостів</figcaption></figure>
+        <figure><img src="cases/an2-08.jpg" alt="85 тис. переглядів, 98% нових людей" loading="lazy"><figcaption>85 тис. переглядів, 98% нових людей</figcaption></figure>
+        <figure><img src="cases/an2-09.jpg" alt="51 тис. переглядів одного відео" loading="lazy"><figcaption>51 тис. переглядів одного відео</figcaption></figure>
+        <figure><img src="cases/an2-12.jpg" alt="136 тис. охоплених людей за 3 місяці" loading="lazy"><figcaption>136 тис. охоплених людей і 295 тис. показів за 3 місяці</figcaption></figure>
+        <figure><img src="cases/an2-13.jpg" alt="Мій блог: 30 тис. переглядів, 1,7 тис. вподобань" loading="lazy"><figcaption>Мій блог: 30 тис. переглядів, 1,7 тис. вподобань</figcaption></figure>
+        <figure><img src="cases/an2-14.jpg" alt="Мій блог: 28 тис. переглядів і 279 поширень" loading="lazy"><figcaption>Мій блог: 28 тис. переглядів і 279 поширень</figcaption></figure>
+        <figure><img src="cases/an2-15.jpg" alt="Мій блог: 7 357 переглядів" loading="lazy"><figcaption>Мій блог: 7 357 переглядів</figcaption></figure>
+        <figure><img src="cases/an2-16.jpg" alt="Мій блог: 6 813 переглядів" loading="lazy"><figcaption>Мій блог: 6 813 переглядів</figcaption></figure>
+        <figure><img src="cases/an2-17.jpg" alt="Мій блог: 7 247 переглядів" loading="lazy"><figcaption>Мій блог: 7 247 переглядів</figcaption></figure>
       </div>
       <p class="rs-hint">Гортай вбік →</p>
     </div>
     <div class="rs-accs">
-      <details class="rs-acc">
-        <summary><span>Приклади контенту, який ми створили</span><i></i></summary>
+      <details class="rs-acc rs-rv">
+        <summary><span>Контент, який дав ці результати</span><i></i></summary>
         <div class="rs-body">
-          <div class="rs-works">
-            <figure><img src="cases/work-kebab.jpg" alt="Стрічка Don's Kebab" loading="lazy"><figcaption>Don's Kebab, Прага: стрічка і рілс для ресторану</figcaption></figure>
-            <figure><img src="cases/work-lash.jpg" alt="Новий формат для MK Lashbrow" loading="lazy"><figcaption>MK Lashbrow: новий формат рілс для майстра брів і вій</figcaption></figure>
-            <figure><img src="cases/work-tiktok.jpg" alt="TikTok клініки епіляції" loading="lazy"><figcaption>Клініка епіляції, Прага: TikTok чеською</figcaption></figure>
-            <figure><img src="cases/work-photo.jpg" alt="Фотосесія для контенту клієнтки" loading="lazy"><figcaption>Фотосесія для контенту б'юті-майстра</figcaption></figure>
+          <div class="rs-tabs">
+            <input type="radio" name="rs-tab" id="rs-t1" checked><input type="radio" name="rs-tab" id="rs-t2"><input type="radio" name="rs-tab" id="rs-t4">
+            <div class="rs-tabbar"><label for="rs-t1">Рілс</label><label for="rs-t2">Дизайн</label><label for="rs-t4">Фотосесії</label></div>
+            <div class="rs-panel p1"><p class="rs-hint" style="margin:0 0 12px">Натисни, щоб увімкнути відео зі звуком</p><div class="rs-grid">
+              <figure class="vid"><video src="cases/vid-06.mp4" poster="cases/vid-06.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-07.mp4" poster="cases/vid-07.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-16.mp4" poster="cases/vid-16.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-21.mp4" poster="cases/vid-21.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-22.mp4" poster="cases/vid-22.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-23.mp4" poster="cases/vid-23.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-24.mp4" poster="cases/vid-24.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-25.mp4" poster="cases/vid-25.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-26.mp4" poster="cases/vid-26.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-27.mp4" poster="cases/vid-27.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-28.mp4" poster="cases/vid-28.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-29.mp4" poster="cases/vid-29.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-30.mp4" poster="cases/vid-30.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-31.mp4" poster="cases/vid-31.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-32.mp4" poster="cases/vid-32.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-33.mp4" poster="cases/vid-33.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-34.mp4" poster="cases/vid-34.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-35.mp4" poster="cases/vid-35.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-36.mp4" poster="cases/vid-36.jpg" controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/vid-37.mp4" poster="cases/vid-37.jpg" controls playsinline preload="none"></video></figure>
+</div></div>
+            <div class="rs-panel p2"><div class="rs-grid">
+              <figure><img src="cases/d-new-1.jpg" alt="" loading="lazy"><figcaption>Креатив для косметики REJURAN</figcaption></figure>
+              <figure><img src="cases/d-new-2.jpg" alt="" loading="lazy"><figcaption>Сторіс для ароматів для дому</figcaption></figure>
+              <figure><img src="cases/d-new-3.jpg" alt="" loading="lazy"><figcaption>Креатив для догляду від дерматолога</figcaption></figure>
+              <figure><img src="cases/d-pmu-1.jpg" alt="" loading="lazy"><figcaption>Перманентний макіяж, Дубай</figcaption></figure>
+              <figure><img src="cases/d-pmu-2.jpg" alt="" loading="lazy"><figcaption>Перманентний макіяж, Дубай</figcaption></figure>
+              <figure><img src="cases/d-pmu-3.jpg" alt="" loading="lazy"><figcaption>Перманентний макіяж губ</figcaption></figure>
+              <figure><img src="cases/d-pmu-4.jpg" alt="" loading="lazy"><figcaption>Перманентний макіяж, Дубай</figcaption></figure>
+              <figure><img src="cases/d-carousel.jpg" alt="" loading="lazy"><figcaption>Пост-карусель для клініки епіляції</figcaption></figure>
+              <figure><img src="cases/d-promo.jpg" alt="" loading="lazy"><figcaption>Акційний креатив −20%</figcaption></figure>
+              <figure><img src="cases/d-burger.jpg" alt="" loading="lazy"><figcaption>Візуал стрічки для бургерної</figcaption></figure>
+              <figure><img src="cases/skin13.jpg" alt="" loading="lazy"><figcaption>SKIN 13, Київ: логотип на фасаді</figcaption></figure>
+              <figure><img src="cases/d-hair-1.jpg" alt="" loading="lazy"><figcaption>Магазин догляду за волоссям</figcaption></figure>
+              <figure><img src="cases/d-hair-3.jpg" alt="" loading="lazy"><figcaption>Інтерактив у сторіс</figcaption></figure>
+              <figure><img src="cases/d-hair-4.jpg" alt="" loading="lazy"><figcaption>Підбір засобів під проблему</figcaption></figure>
+              <figure><img src="cases/d-hair-2.jpg" alt="" loading="lazy"><figcaption>Продаюча сторіс</figcaption></figure>
+              <figure><img src="cases/d-epil-3.jpg" alt="" loading="lazy"><figcaption>Клініка епіляції, Прага</figcaption></figure>
+              <figure><img src="cases/st-04.jpg" alt="" loading="lazy"><figcaption>Салон краси: до і після</figcaption></figure>
+              <figure><img src="cases/st-12.jpg" alt="" loading="lazy"><figcaption>Косметика для обличчя</figcaption></figure>
+              <figure><img src="cases/st-13.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: опитування в сторіс</figcaption></figure>
+              <figure><img src="cases/st-14.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: опитування в сторіс</figcaption></figure>
+              <figure><img src="cases/st-15.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: опитування в сторіс</figcaption></figure>
+              <figure><img src="cases/st-16.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: опитування в сторіс</figcaption></figure>
+              <figure><img src="cases/st-17.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: гумор у сторіс</figcaption></figure>
+              <figure><img src="cases/st-18.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: опитування в сторіс</figcaption></figure>
+              <figure><img src="cases/st-19.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: акція в сторіс</figcaption></figure>
+              <figure><img src="cases/st-20.jpg" alt="" loading="lazy"><figcaption>Бургерна, Прага: продаюча сторіс</figcaption></figure>
+              <figure><img src="cases/st-21.jpg" alt="" loading="lazy"><figcaption>Клініка електроепіляції: прогрів у сторіс</figcaption></figure>
+              <figure><img src="cases/st-22.jpg" alt="" loading="lazy"><figcaption>Клініка електроепіляції: прогрів у сторіс</figcaption></figure>
+              <figure><img src="cases/st-23.jpg" alt="" loading="lazy"><figcaption>Клініка електроепіляції: прогрів у сторіс</figcaption></figure>
+              <figure><img src="cases/st-24.jpg" alt="" loading="lazy"><figcaption>Клініка електроепіляції: прогрів у сторіс</figcaption></figure>
+            
+              <figure><img src="cases/ph-09.jpg" alt="" loading="lazy"><figcaption>Студія краси MK: фото для стрічки</figcaption></figure>
+              <figure><img src="cases/ph-11.jpg" alt="" loading="lazy"><figcaption>Майстриня перманентного макіяжу, Прага</figcaption></figure>
+              <figure><img src="cases/ph-13.jpg" alt="" loading="lazy"><figcaption>Салон волосся: фото майстрів</figcaption></figure>
+              <figure><img src="cases/ph-14.jpg" alt="" loading="lazy"><figcaption>Салон краси: стрічка</figcaption></figure>
+              <figure><img src="cases/ph-15.jpg" alt="" loading="lazy"><figcaption>Ресторан кебабів: фото їжі й людей</figcaption></figure>
+            </div></div>
+            <div class="rs-panel p4"><p class="rs-hint" style="margin:0 0 12px">Зйомки, які я продюсувала разом з фотографом</p><div class="rs-grid">
+              <figure class="vid"><video src="cases/phv-1.mp4" poster="cases/phv-1.jpg" muted controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/phv-2.mp4" poster="cases/phv-2.jpg" muted controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/phv-3.mp4" poster="cases/phv-3.jpg" muted controls playsinline preload="none"></video></figure>
+              <figure class="vid"><video src="cases/phv-4.mp4" poster="cases/phv-4.jpg" muted controls playsinline preload="none"></video></figure>
+              <figure><img src="cases/ph-22.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка: портрет</figcaption></figure>
+              <figure><img src="cases/ph-23.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка: процедура</figcaption></figure>
+              <figure><img src="cases/ph-17.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-18.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-19.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-20.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-21.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-24.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-25.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-26.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-27.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-28.jpg" alt="" loading="lazy"><figcaption>Б'юті-зйомка</figcaption></figure>
+              <figure><img src="cases/ph-01.jpg" alt="" loading="lazy"><figcaption>Фотосесія для майстрині епіляції</figcaption></figure>
+              <figure><img src="cases/ph-02.jpg" alt="" loading="lazy"><figcaption>Процедура в кадрі</figcaption></figure>
+              <figure><img src="cases/ph-03.jpg" alt="" loading="lazy"><figcaption>Процедура в кадрі</figcaption></figure>
+              <figure><img src="cases/ph-04.jpg" alt="" loading="lazy"><figcaption>Майстриня за роботою</figcaption></figure>
+              <figure><img src="cases/ph-05.jpg" alt="" loading="lazy"><figcaption>Деталі процедури</figcaption></figure>
+            </div></div>
           </div>
         </div>
       </details>
-      <details class="rs-acc">
-        <summary><span>10+ ніш, з&nbsp;якими я&nbsp;працювала</span><i></i></summary>
+      <details class="rs-acc rs-rv">
+        <summary><span>20+ напрямів, з якими я працювала</span><i></i></summary>
         <div class="rs-body">
           <p class="rs-sub">Б'юті</p>
-          <div class="rs-tags"><span>Волосся</span><span>Брови</span><span>Перманент</span><span>Манікюр</span><span>Макіяж</span><span>Візажисти і&nbsp;гримери</span><span>Вії</span><span>Косметологія</span><span>Лазерна епіляція</span><span>Електроепіляція</span></div>
-          <p class="rs-sub">Бізнес і&nbsp;послуги</p>
-          <div class="rs-tags"><span>Ресторани, кафе, бістро</span><span>Подарункові бокси</span><span>Будівництво</span><span>Дизайн інтер'єрів</span><span>Оренда преміум-авто</span><span>Автосервіс</span><span>Клінінгова компанія</span></div>
+          <div class="rs-tags"><span>Волосся</span><span>Брови</span><span>Перманент</span><span>Манікюр</span><span>Макіяж</span><span>Візажисти і гримери</span><span>Вії</span><span>Косметологія</span><span>Лазерна епіляція</span><span>Електроепіляція</span><span>Магазин косметики</span></div>
+          <p class="rs-sub">Бізнес і послуги</p>
+          <div class="rs-tags"><span>Ресторани, кафе, бістро</span><span>Спортивний бренд одягу</span><span>Подарункові бокси</span><span>Будівництво</span><span>Дизайн інтер'єрів</span><span>Оренда преміум-авто</span><span>Автосервіс</span><span>Клінінгова компанія</span></div>
           <p class="rs-sub">Експерти</p>
           <div class="rs-tags"><span>Особисті бренди</span><span>Запуски навчань</span></div>
         </div>
       </details>
-      <details class="rs-acc">
-        <summary><span>Що&nbsp;я&nbsp;роблю для клієнтів</span><i></i></summary>
+      <details class="rs-acc rs-rv">
+        <summary><span>Що я роблю для клієнтів</span><i></i></summary>
         <div class="rs-body">
           <ul class="rs-list">
-            <li>Консультую і&nbsp;пишу стратегії під продажі з&nbsp;блогу</li>
-            <li>Запускаю таргетовану рекламу і&nbsp;за&nbsp;1–2&nbsp;дні оптимізації знижую вартість кліка вдвічі, тож зацікавлених людей стає більше</li>
-            <li>Знімаю весь контент на&nbsp;місяць за&nbsp;1&nbsp;день, бо&nbsp;все планую наперед</li>
-            <li>Запускаю навчання експертів і&nbsp;свої власні</li>
-          </ul>
-        </div>
-      </details>
-      <details class="rs-acc">
-        <summary><span>Мій досвід</span><i></i></summary>
-        <div class="rs-body">
-          <ul class="rs-list">
-            <li>5+ років у&nbsp;СММ, контенті й&nbsp;маркетингу</li>
-            <li>Працювала у&nbsp;2 агенціях, тож маю досвід роботи в&nbsp;команді, а&nbsp;паралельно вела власних клієнтів</li>
-            <li>Працювала з&nbsp;українським, чеським і&nbsp;американським ринком</li>
-            <li>Багато клієнтів у&nbsp;Празі приходили до&nbsp;мене по&nbsp;рекомендаціях і&nbsp;залишалися надовго</li>
-            <li>Зараз активно розвиваю свій блог, і&nbsp;мій головний проєкт тепер це&nbsp;я</li>
+            <li>створюю стратегії</li>
+            <li>пишу сценарії</li>
+            <li>роблю чіткий план, що і коли публікувати</li>
+            <li>відповідаю за аналітику і звітність</li>
+            <li>супроводжую на кожному етапі</li>
+            <li>займаюся запусками</li>
+            <li>створюю бізнес-моделі, особливо для інфобізнесу</li>
           </ul>
         </div>
       </details>
     </div>
   </div>
 </section>
+
 
   <footer class="foot" style="margin-top: 88px; padding: 64px 0 72px">
     <span class="candle" aria-hidden="true" style="left: 8%; top: 30%; animation-delay: 0s"></span><span class="candle s" aria-hidden="true" style="left: 22%; top: 14%; animation-delay: 1.1s"></span><span class="candle" aria-hidden="true" style="left: 4%; top: 64%; animation-delay: 2.2s"></span><span class="candle s" aria-hidden="true" style="left: 64%; top: 18%; animation-delay: 0.6s"></span><span class="candle" aria-hidden="true" style="left: 78%; top: 34%; animation-delay: 1.7s"></span><span class="candle s" aria-hidden="true" style="left: 92%; top: 12%; animation-delay: 2.9s"></span>
@@ -1587,4 +1828,5 @@ bvMagic(document.querySelector('.root'));
 })();
 
 </script>
+<script>{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('rs-in');o.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.rs-rv').forEach(x=>o.observe(x));}</script>
 </body></html>
