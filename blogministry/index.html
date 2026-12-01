@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blogministry · закритий клуб Alena Solovejko</title>
+<meta name="description" content="Блогміністерство: закритий клуб у Telegram для тих, хто розвиває блог і працює з контентом. Тренди щотижня, розбори, бібліотека уроків і підтримка">
+<meta name="theme-color" content="#F3E9DA">
+<link rel="icon" href="../img/ladybug.svg">
+<style>
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-cyrillic-400-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:300;font-display:swap;src:url(../fonts/ibm-plex-sans-cyrillic-300-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:300;font-display:swap;src:url(../fonts/ibm-plex-sans-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans";font-style:italic;font-weight:300;font-display:swap;src:url(../fonts/ibm-plex-sans-cyrillic-300-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"IBM Plex Sans";font-style:italic;font-weight:300;font-display:swap;src:url(../fonts/ibm-plex-sans-latin-300-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-sans-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+
+:root{
+  --paper:#F4EADB;--paper2:#EFE2CF;--card:#F8F0E4;
+  --ink:#3B1A1F;--soft:#6E5157;
+  --bord:#6B1824;--bord2:#4A0F18;--bord3:#2C0910;
+  --gold:#C9A35A;--gold2:#E6CD92;--goldd:#8E6A2B;
+  --rose:#E9CFCB;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"IBM Plex Sans",system-ui,sans-serif;
+  --gold-grad:linear-gradient(135deg,#8a6526 0%,#f3dfa6 22%,#b98b3b 42%,#f7e7b8 58%,#94702c 78%,#e9cf8c 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+b,strong{font-weight:400}
+.wrap{max-width:520px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.25;color:var(--ink)}
+.h2{font-size:clamp(30px,8.4vw,40px);text-align:center;line-height:1.2}
+.h2 i,.script{font-style:italic}
+.lead{text-align:center;color:var(--soft);font-size:15px}
+section{position:relative}
+
+/* stripes */
+.stripes{background:
+  repeating-linear-gradient(90deg,transparent 0 30px,rgba(201,163,90,.28) 30px 31px,rgba(107,24,36,.075) 31px 61px,rgba(201,163,90,.28) 61px 62px),var(--paper)}
+
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;width:min(100%,300px);margin:0 auto;height:56px;border-radius:999px;
+  background:linear-gradient(180deg,#7A1E2B,#5A1220);color:#F7E9CF;text-decoration:none;font-family:var(--sans);font-weight:400;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  box-shadow:inset 0 0 0 1px rgba(230,205,146,.55),inset 0 0 0 4px #651826,inset 0 0 0 5px rgba(230,205,146,.35),0 8px 20px rgba(74,15,24,.28);transition:transform .2s}
+.btn:active{transform:scale(.98)}
+.btn.gold{background:var(--gold-grad);color:var(--bord3);box-shadow:inset 0 0 0 1px rgba(90,60,15,.4),0 8px 20px rgba(0,0,0,.3)}
+
+/* ===== HERO ===== */
+.hero{padding:22px 0 54px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--soft);letter-spacing:.04em}
+.hero .top a{color:var(--bord);text-decoration:none}
+.hero .top .lb{width:26px;height:30px}
+.hero h1{margin-top:22px;text-align:center;font-style:italic;font-size:clamp(54px,16vw,78px);line-height:1.05;color:var(--bord);letter-spacing:-.01em}
+.hero .ua{display:block;text-align:center;font-family:var(--serif);font-size:15px;letter-spacing:.32em;text-transform:uppercase;color:var(--goldd);margin-top:8px}
+.arch{position:relative;margin:26px auto 0;width:86%;max-width:400px;aspect-ratio:3/3.7;border-radius:999px 999px 18px 18px;padding:9px;background:var(--gold-grad);box-shadow:0 18px 40px rgba(74,15,24,.28)}
+.arch::before{content:"";position:absolute;inset:4px;border-radius:999px 999px 15px 15px;border:1px solid rgba(80,50,10,.45);pointer-events:none;z-index:2}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;border-radius:999px 999px 11px 11px}
+.hero-card{position:relative;z-index:3;margin:-70px auto 0;width:94%;max-width:430px;background:var(--card);border-radius:18px;padding:22px 22px 24px;text-align:center;font-size:15px;line-height:1.6;
+  box-shadow:inset 0 0 0 1px rgba(201,163,90,.6),inset 0 0 0 6px var(--card),inset 0 0 0 7px rgba(107,24,36,.25),0 14px 30px rgba(74,15,24,.18)}
+.hero-card b{color:var(--bord)}
+.hero .btn{margin-top:26px}
+.hero .note{margin-top:16px;text-align:center;font-size:13.5px;color:var(--soft);line-height:1.55}
+
+/* ===== VIDEO ===== */
+.video{padding:54px 0 64px;text-align:center}
+.video h2{font-size:clamp(32px,9vw,42px)}
+.video .lead{margin-top:10px}
+.oval{position:relative;width:min(78%,330px);aspect-ratio:3/4;margin:30px auto 0;border-radius:50%;padding:14px;background:var(--gold-grad);box-shadow:0 18px 40px rgba(74,15,24,.3)}
+.oval::before,.oval::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.oval::before{inset:5px;border:2px dotted rgba(90,60,15,.55)}
+.oval::after{inset:12px;box-shadow:inset 0 0 0 2px #7a5520,inset 0 0 18px rgba(0,0,0,.45)}
+.oval img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%}
+.oval .knot{position:absolute;left:50%;top:-16px;transform:translateX(-50%);width:54px;height:30px}
+.oval .knot.b{top:auto;bottom:-16px;transform:translateX(-50%) rotate(180deg)}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:1.5px solid rgba(247,233,207,.9);background:rgba(74,15,24,.35);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:3}
+.play svg{width:26px;margin-left:5px}
+.video .watch{display:inline-block;margin-top:22px;font-family:var(--serif);font-style:italic;font-size:21px;color:var(--bord);transform:rotate(-4deg)}
+.vmodal{position:fixed;inset:0;background:rgba(20,5,8,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.vmodal.on{display:flex}
+.vmodal video{max-width:100%;max-height:86vh;border-radius:14px}
+.vmodal .soon{background:var(--card);border-radius:18px;padding:28px 24px;text-align:center;max-width:340px;font-size:15px}
+.vmodal .soon h3{font-size:24px;margin-bottom:8px;color:var(--bord)}
+.vmodal .x{position:absolute;top:18px;right:20px;color:#F7E9CF;font-size:30px;background:none;border:0;cursor:pointer}
+
+/* ===== INSIDE ===== */
+.inside{padding:58px 0 60px;background:var(--paper)}
+.inside .price-hint{margin:16px auto 0;width:max-content;padding:9px 22px;border-radius:999px;font-size:14px;text-align:center;line-height:1.4;background:var(--card);box-shadow:inset 0 0 0 1px var(--gold)}
+.inside .price-hint b{color:var(--bord)}
+.tg{position:relative;margin:30px auto 34px;max-width:380px;background:#FBF6EE;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(74,15,24,.2),0 0 0 1px rgba(201,163,90,.5);transform:rotate(-1.5deg)}
+.tg-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(180deg,#6B1824,#4A0F18);color:#F7E9CF}
+.tg-ava{width:42px;height:42px;border-radius:50%;background:#2C0910;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--gold)}
+.tg-ava img{width:24px}
+.tg-head b{display:block;font-family:var(--serif);font-size:18px;font-weight:400;line-height:1.2}
+.tg-head small{font-size:12px;opacity:.75}
+.tg-row{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid rgba(107,24,36,.08)}
+.tg-row:last-child{border:0}
+.tg-ic{flex:0 0 36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;background:var(--rose)}
+.tg-row div{flex:1;min-width:0}
+.tg-row b{display:block;font-size:14px;color:var(--ink);font-weight:400}
+.tg-row span{display:block;font-size:12.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tg-row em{font-style:normal;font-size:11px;color:#fff;background:var(--bord);border-radius:999px;padding:1px 7px}
+.tg-stamp{position:absolute;right:-6px;bottom:-14px;width:70px;transform:rotate(12deg)}
+
+.acc{display:grid;gap:12px}
+.acc-item{background:var(--card);border-radius:4px;box-shadow:inset 0 0 0 1px rgba(107,24,36,.35),inset 0 0 0 5px var(--card),inset 0 0 0 6px rgba(201,163,90,.7);transition:background .3s}
+.acc-item button{all:unset;box-sizing:border-box;display:block;width:100%;padding:18px 54px 16px 20px;position:relative;cursor:pointer}
+.acc-item h3{font-size:23px;line-height:1.25}
+.acc-item h3 .em{font-size:18px}
+.acc-item .sub{display:block;margin-top:5px;font-size:13.5px;color:var(--soft);line-height:1.5}
+.acc-item .pm{position:absolute;right:20px;top:22px;width:16px;height:16px}
+.acc-item .pm::before,.acc-item .pm::after{content:"";position:absolute;left:0;top:7.5px;width:16px;height:1px;background:var(--ink);transition:transform .3s}
+.acc-item .pm::after{transform:rotate(90deg)}
+.acc-item.open .pm::before{transform:rotate(45deg)}
+.acc-item.open .pm::after{transform:rotate(135deg)}
+.acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.acc-item.open .acc-body{grid-template-rows:1fr}
+.acc-body>div{overflow:hidden}
+.acc-body p{padding:0 20px 0;font-size:14.5px;line-height:1.62}
+.acc-body p+p{margin-top:10px}
+.acc-body>div>p:last-child{padding-bottom:20px}
+.acc-item.dark{background:var(--bord2);box-shadow:inset 0 0 0 1px rgba(230,205,146,.45),inset 0 0 0 5px var(--bord2),inset 0 0 0 6px rgba(230,205,146,.25)}
+.acc-item.dark h3,.acc-item.dark .sub{color:#F4E6CF}
+.acc-item.dark .sub{opacity:.8}
+.acc-item.dark{position:relative;padding:18px 20px}
+.more-tag{position:absolute;right:14px;top:-12px;background:var(--card);color:var(--ink);font-size:12px;padding:3px 12px;border-radius:3px;transform:rotate(3deg);box-shadow:0 3px 8px rgba(0,0,0,.2)}
+.inside .btn{margin-top:34px}
+
+/* ===== WHO FOR ===== */
+.who{padding:60px 0 70px;background:
+  radial-gradient(ellipse at 50% 0%,rgba(201,163,90,.18),transparent 60%),
+  radial-gradient(circle at 20% 30%,rgba(255,255,255,.03) 0 2px,transparent 3px) 0 0/34px 34px,
+  linear-gradient(180deg,#3A0C14,#260810)}
+.who::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 50% 50%,transparent 9px,rgba(201,163,90,.09) 10px,transparent 11px) 0 0/44px 44px;pointer-events:none}
+.who .h2{color:#F4E6CF;position:relative}
+.who .lead{color:#D9C3B5;margin-top:10px;position:relative}
+.stamps{display:grid;gap:26px;margin-top:36px;position:relative}
+.stamp{--r:7px;position:relative;padding:calc(var(--r) + 22px) 26px calc(var(--r) + 24px);text-align:center;
+  -webkit-mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 97%,#000) calc(-1*var(--r)) calc(-1*var(--r))/calc(2.6*var(--r)) calc(2.6*var(--r)) round,linear-gradient(#000 0 0) content-box;
+  mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 97%,#000) calc(-1*var(--r)) calc(-1*var(--r))/calc(2.6*var(--r)) calc(2.6*var(--r)) round,linear-gradient(#000 0 0) content-box;
+  -webkit-mask-composite:source-over;mask-composite:add}
+.stamp::before{content:"";position:absolute;inset:calc(var(--r) + 8px);border:1px dashed currentColor;opacity:.35;pointer-events:none}
+.stamp:nth-child(odd){transform:rotate(-1.6deg)}
+.stamp:nth-child(even){transform:rotate(1.4deg)}
+.stamp .ic{width:46px;height:46px;margin:0 auto 10px}
+.stamp h3{font-size:27px;color:inherit;line-height:1.2}
+.stamp h3 i{font-style:italic}
+.stamp p{margin-top:10px;font-size:14.5px;line-height:1.6}
+.s1{background:#F6EBD7;color:var(--ink)}
+.s2{background:#7A1E2B;color:#F6E7CF}
+.s3{background:linear-gradient(135deg,#d8b56f,#f1dca4 50%,#c79d50);color:#3a2408}
+.s4{background:#E9CFCB;color:var(--ink)}
+
+/* ===== REVIEWS ===== */
+.reviews{padding:62px 0 60px}
+.car{position:relative}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;justify-content:center}
+.car-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:22px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--bord);background:transparent;color:var(--bord);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.car-nav button svg{width:14px}
+.dots{display:flex;gap:6px}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(107,24,36,.22);transition:.3s}
+.dots i.on{background:var(--bord);width:16px;border-radius:4px}
+.frame{position:relative;width:min(92%,380px);aspect-ratio:1/1.08;padding:24px;background:var(--gold-grad);border-radius:3px;box-shadow:0 18px 36px rgba(74,15,24,.3)}
+.frame::before{content:"";position:absolute;inset:7px;border:2px solid rgba(90,60,15,.5);box-shadow:inset 0 0 0 3px rgba(247,231,184,.7);pointer-events:none}
+.frame .orn{position:absolute;width:30px;height:30px;z-index:2}
+.frame .orn.tl{left:-6px;top:-6px}.frame .orn.tr{right:-6px;top:-6px;transform:scaleX(-1)}
+.frame .orn.bl{left:-6px;bottom:-6px;transform:scaleY(-1)}.frame .orn.br{right:-6px;bottom:-6px;transform:scale(-1)}
+.frame .in{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden;
+  box-shadow:inset 0 0 0 2px #6d4b18,inset 0 0 22px rgba(0,0,0,.35)}
+.frame .in.damask{background:radial-gradient(circle at 50% 50%,rgba(230,205,146,.18) 0 3px,transparent 4px) 0 0/22px 22px,radial-gradient(circle at 0 0,rgba(230,205,146,.12) 0 6px,transparent 7px) 0 0/22px 22px,#6B1824}
+.frame .in.rose{background:radial-gradient(circle,rgba(255,255,255,.35) 0 2px,transparent 3px) 0 0/18px 18px,#E5C2BE}
+.frame .in.cream{background:radial-gradient(circle,rgba(201,163,90,.25) 0 2px,transparent 3px) 0 0/18px 18px,#EFE2CC}
+.frame .in img{max-height:100%;width:auto;max-width:100%;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,.28);object-fit:contain}
+.msg{background:#FBF6EE;border-radius:14px;padding:14px 14px 10px;font-size:13px;line-height:1.5;max-width:270px;box-shadow:0 8px 18px rgba(0,0,0,.28);text-align:left}
+.msg .who-m{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.msg .who-m i{width:26px;height:26px;border-radius:50%;background:var(--gold-grad);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:var(--serif);font-size:13px;color:var(--bord3)}
+.msg .who-m b{font-size:13px}
+.msg .who-m small{display:block;font-size:11px;color:var(--soft);line-height:1.2}
+.msg time{display:block;text-align:right;font-size:10.5px;color:var(--soft);margin-top:4px}
+.cap{text-align:center;margin-top:14px;font-size:13px;color:var(--soft);font-style:italic}
+
+/* ===== ABOUT ===== */
+.about{padding:58px 0 60px;overflow:hidden}
+.about .kick{text-align:center;font-family:var(--serif);font-size:34px;line-height:1}
+.about .name{text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(48px,14vw,64px);line-height:1.1;color:var(--bord);margin-top:4px}
+.collage{position:relative;height:430px;margin-top:22px}
+.collage .main{position:absolute;left:50%;top:30px;transform:translateX(-50%) rotate(-2deg);width:62%;max-width:290px;aspect-ratio:3/4;padding:10px 10px 42px;background:#FBF6EE;box-shadow:0 18px 36px rgba(74,15,24,.3)}
+.collage .main img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.collage .main span{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--bord)}
+.collage .pol{position:absolute;width:34%;max-width:160px;aspect-ratio:1;padding:7px 7px 26px;background:#FBF6EE;box-shadow:0 12px 24px rgba(74,15,24,.28)}
+.collage .pol img{width:100%;height:100%;object-fit:cover}
+.collage .p1{left:2%;top:0;transform:rotate(-9deg)}
+.collage .p2{right:1%;bottom:8px;transform:rotate(8deg)}
+.collage .film{position:absolute;right:3%;top:10px;width:58px;height:190px;background:#1b0a0d;transform:rotate(6deg);padding:12px 8px;display:flex;flex-direction:column;gap:8px;
+  background-image:radial-gradient(circle,#F4EADB 0 2px,transparent 2.5px),radial-gradient(circle,#F4EADB 0 2px,transparent 2.5px);background-size:8px 12px,8px 12px;background-position:1px 0,50px 0;background-repeat:repeat-y}
+.collage .film img{flex:1;object-fit:cover;width:100%;filter:grayscale(1) contrast(1.1)}
+.collage .tape{position:absolute;width:86px;height:24px;background:rgba(233,207,203,.75);left:50%;top:18px;transform:translateX(-50%) rotate(-4deg);z-index:3}
+.collage .lb-s{position:absolute;left:6%;bottom:30px;width:74px;transform:rotate(-14deg)}
+
+.letter{position:relative;margin-top:30px;background:#FBF6EE;padding:46px 24px 34px;box-shadow:0 16px 34px rgba(74,15,24,.18);
+  background-image:repeating-linear-gradient(180deg,transparent 0 29px,rgba(107,24,36,.07) 29px 30px);background-position:0 18px}
+.spiral{position:absolute;left:16px;right:16px;top:-12px;display:flex;justify-content:space-between}
+.spiral i{width:10px;height:28px;border-radius:6px;border:2.5px solid #9b7a3b;border-left-color:#e9cf8c;background:transparent;position:relative}
+.spiral i::after{content:"";position:absolute;left:50%;bottom:-8px;width:7px;height:7px;border-radius:50%;background:#d9c7ab;transform:translateX(-50%)}
+.letter .date{position:absolute;right:22px;top:20px;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--soft)}
+.letter h3{font-size:28px;line-height:1.25;color:var(--bord)}
+.letter p{margin-top:14px;font-size:15px;line-height:1.75}
+.letter .soul{font-family:var(--serif);font-size:25px;line-height:1.35;text-align:right;margin-top:26px;color:var(--ink)}
+.letter .big{font-family:var(--serif);font-size:24px;line-height:1.4;margin-top:20px}
+.letter .sign{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--bord);margin-top:22px}
+.seal{width:120px;height:120px;margin:26px 0 0 auto;transform:rotate(-8deg)}
+
+/* ===== WHAT IF ===== */
+.whatif{padding:60px 0 64px;background:
+  radial-gradient(ellipse at 50% 30%,rgba(122,30,43,.55),transparent 65%),
+  repeating-linear-gradient(92deg,rgba(0,0,0,.12) 0 3px,transparent 3px 11px,rgba(255,255,255,.025) 11px 13px,transparent 13px 27px),
+  linear-gradient(180deg,#3B1310,#2A0C0D)}
+.whatif .h2{color:#F4E6CF}
+.binder{display:flex;justify-content:center}
+.page{position:relative;width:min(92%,390px);margin:30px auto 0;background:#FBF6EE;border-radius:4px 10px 10px 4px;padding:28px 22px 30px 50px;box-shadow:0 20px 40px rgba(0,0,0,.45);min-height:560px}
+.rings{position:absolute;left:-18px;top:18px;bottom:18px;display:flex;flex-direction:column;justify-content:space-between;padding:4px 0;pointer-events:none}
+.rings i{position:relative;display:block;width:44px;height:14px;border-radius:9px;border:3px solid #b8924a;border-top-color:#f2deaa;border-bottom-color:#7d5a22;box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.rings i::before{content:"";position:absolute;right:-1px;top:50%;width:9px;height:9px;border-radius:50%;background:#2A0C0D;transform:translateY(-50%);z-index:-1}
+.page h3{font-size:25px;line-height:1.28;color:var(--bord)}
+.page p{margin-top:14px;font-size:14.5px;line-height:1.68}
+mark{background:linear-gradient(180deg,transparent 12%,rgba(201,120,130,.32) 12% 92%,transparent 92%);color:inherit;padding:0 2px}
+.page .pin{position:absolute;right:-10px;top:-16px;width:70px;transform:rotate(14deg)}
+.whatif .car-nav button{border-color:#E6CD92;color:#E6CD92}
+.whatif .dots i{background:rgba(230,205,146,.3)}
+.whatif .dots i.on{background:#E6CD92}
+
+.fit{padding:58px 0 10px;text-align:center}
+.fit h2{font-size:clamp(28px,7.6vw,36px);line-height:1.25}
+.fit p{margin-top:18px;font-size:15px;line-height:1.7}
+
+/* ===== PRICES ===== */
+.prices{padding:50px 0 56px}
+.plans{display:grid;gap:26px;margin-top:30px}
+.plan{background:var(--card);padding:8px;box-shadow:inset 0 0 0 1px rgba(107,24,36,.35),inset 0 0 0 5px var(--card),inset 0 0 0 6px rgba(201,163,90,.7),0 12px 26px rgba(74,15,24,.12);text-align:center}
+.plan .ph{position:relative;height:150px;overflow:hidden}
+.plan .ph img{width:100%;height:100%;object-fit:cover}
+.plan .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,9,16,.25),rgba(44,9,16,.62))}
+.plan .ph b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;font-family:var(--serif);font-style:italic;font-weight:400;font-size:42px;color:#F7E9CF;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.plan .desc{padding:22px 18px 0;font-size:14px;line-height:1.55}
+.plan .desc b{color:var(--bord)}
+.plan .desc small{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+.plan .sum{font-family:var(--serif);font-size:46px;line-height:1;margin:22px 0 4px;color:var(--ink)}
+.plan .per{font-size:12.5px;color:var(--soft)}
+.plan .btn{margin:22px auto 22px;width:86%}
+.plan .save{position:absolute;right:16px;bottom:-12px;background:#FBF6EE;font-size:12px;padding:4px 12px;transform:rotate(-4deg);box-shadow:0 3px 8px rgba(0,0,0,.18);border:1px dashed var(--gold);color:var(--bord)}
+.plan .bwrap{position:relative;margin:22px auto 26px;width:86%}
+.plan .bwrap .btn{margin:0;width:100%}
+.plan.best{box-shadow:inset 0 0 0 1px rgba(107,24,36,.5),inset 0 0 0 5px var(--card),inset 0 0 0 7px var(--gold),0 16px 32px rgba(74,15,24,.2)}
+.prices .foot{margin-top:28px;text-align:center;font-size:14px;line-height:1.65}
+
+/* ===== FAQ ===== */
+.faq{padding:30px 0 60px}
+.faq .acc{margin-top:28px;gap:10px}
+.faq .acc-item h3{font-size:19px;line-height:1.32}
+.faq .acc-item .pm{top:21px}
+
+/* ===== FINAL ===== */
+.final{padding:56px 0 0;text-align:center}
+.final .lbbig{width:86px;margin:0 auto}
+.final blockquote{margin-top:18px;font-family:var(--serif);font-size:clamp(23px,6.4vw,29px);line-height:1.4}
+.final blockquote mark{background:linear-gradient(180deg,transparent 12%,rgba(201,163,90,.35) 12% 92%,transparent 92%)}
+.final .small{margin-top:18px;font-size:14.5px;color:var(--soft);line-height:1.65}
+.final-pol{position:relative;width:min(70%,280px);margin:40px auto 0;padding:10px 10px 36px;background:#FBF6EE;transform:rotate(3deg);box-shadow:0 18px 36px rgba(74,15,24,.3);z-index:2}
+.final-pol img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:50% 18%}
+.final-pol .seal2{position:absolute;right:-30px;bottom:-26px;width:104px;transform:rotate(-12deg)}
+.closing{position:relative;margin-top:-60px;padding:110px 0 60px;background:linear-gradient(180deg,#4A0F18,#2C0910)}
+.closing::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 9px,rgba(201,163,90,.08) 10px,transparent 11px) 0 0/44px 44px}
+.closing h2{position:relative;color:#F4E6CF;font-size:clamp(26px,7.2vw,33px);line-height:1.35}
+.closing h2 mark{background:linear-gradient(180deg,transparent 10%,rgba(201,163,90,.32) 10% 94%,transparent 94%)}
+.closing .btn{margin-top:30px;position:relative}
+footer{background:#2C0910;color:#D9C3B5;text-align:center;padding:10px 22px 44px;font-size:13px;line-height:1.8}
+footer .line{width:60px;height:1px;background:var(--gold);margin:0 auto 22px;opacity:.6}
+footer a{color:#E6CD92}
+footer .brand{font-family:var(--serif);font-style:italic;font-size:22px;color:#F4E6CF}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (min-width:700px){.collage{height:470px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6526"/><stop offset=".35" stop-color="#f3dfa6"/><stop offset=".6" stop-color="#b98b3b"/><stop offset=".8" stop-color="#f7e7b8"/><stop offset="1" stop-color="#94702c"/></linearGradient>
+    <symbol id="orn" viewBox="0 0 30 30"><path d="M3 27C3 12 12 3 27 3" fill="none" stroke="url(#g)" stroke-width="2"/><circle cx="7" cy="7" r="5" fill="url(#g)" stroke="#6d4b18" stroke-width=".8"/><circle cx="7" cy="7" r="2" fill="#6d4b18"/><path d="M12 5c4 1 6 3 7 7M5 12c1 4 3 6 7 7" fill="none" stroke="#6d4b18" stroke-width=".8"/></symbol>
+    <symbol id="knot" viewBox="0 0 54 30"><path d="M27 26c-8-2-14-8-22-6 4-6 12-6 16-2-2-6 0-12 6-14 6 2 8 8 6 14 4-4 12-4 16 2-8-2-14 4-22 6z" fill="url(#g)" stroke="#6d4b18" stroke-width=".8"/><circle cx="27" cy="16" r="3.2" fill="#6d4b18"/></symbol>
+    <symbol id="seal" viewBox="0 0 120 120">
+      <path d="M60 4c6 0 8 4 13 5s9-2 13 2 2 8 5 12 8 4 10 9-2 8-1 13 5 8 4 13-5 6-7 11 1 9-3 13-8 1-12 4-4 8-9 10-8-2-13-1-8 5-13 4-6-5-11-7-9 1-13-3-1-8-4-12-8-4-10-9 2-8 1-13-5-8-4-13 5-6 7-11-1-9 3-13 8-1 12-4 4-8 9-10 8 2 13 1 3-3 7-3z" fill="#6B1824"/>
+      <circle cx="60" cy="60" r="42" fill="#7A1E2B" stroke="#4A0F18" stroke-width="2"/>
+      <circle cx="60" cy="60" r="35" fill="none" stroke="#E6CD92" stroke-opacity=".55" stroke-width="1"/>
+      <path id="sc" d="M60 60m-30 0a30 30 0 1 1 60 0a30 30 0 1 1-60 0" fill="none"/>
+      <text font-family="Playfair Display,Georgia,serif" font-size="8.6" letter-spacing="2.2" fill="#F1DDB0"><textPath href="#sc">BLOGMINISTRY · EST. 2026 · </textPath></text>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===== HERO ===== -->
+<header class="hero stripes">
+  <div class="wrap">
+    <div class="top">
+      <span>Від <a href="https://instagram.com/aleneasolovejko">@aleneasolovejko</a></span>
+      <img class="lb" src="../img/ladybug.svg" alt="">
+    </div>
+    <h1>Blogministry</h1>
+    <span class="ua">Блогміністерство</span>
+    <div class="arch"><img src="../img/me_open.jpg" alt="Alena Solovejko"></div>
+    <div class="hero-card">Це закритий клуб людей, <b>об'єднаних розвитком блогу і контенту</b>, де ти щотижня отримуєш свіжі тренди, розбори своїх відео і підтримку тих, з ким не страшно рости</div>
+    <a class="btn join" href="#prices">Вступити в клуб</a>
+    <p class="note">Клуб у Telegram від бренд-стратега з 5+ роками в SMM, чия методологія вже дала клієнтам 8M+ переглядів рілс</p>
+  </div>
+</header>
+
+<!-- ===== VIDEO ===== -->
+<section class="video stripes">
+  <div class="wrap">
+    <h2 class="reveal">Не хочеш читати?</h2>
+    <p class="lead reveal">Відео-екскурсія на <b>4 хвилини</b> з оглядом усіх гілок клубу</p>
+    <div class="oval reveal">
+      <svg class="knot"><use href="#knot"/></svg>
+      <img src="../img/me_wink.jpg" alt="">
+      <button class="play" id="playBtn" aria-label="Дивитись відео"><svg viewBox="0 0 24 28"><path d="M2 2l20 12L2 26z" fill="#F7E9CF"/></svg></button>
+      <svg class="knot b"><use href="#knot"/></svg>
+    </div>
+    <span class="watch">дивитись відео</span>
+  </div>
+</section>
+<div class="vmodal" id="vmodal">
+  <button class="x" id="vclose" aria-label="Закрити">×</button>
+  <div class="vbox" id="vbox"></div>
+</div>
+
+<!-- ===== INSIDE ===== -->
+<section class="inside">
+  <div class="wrap">
+    <h2 class="h2 reveal"><i>Що всередині клубу?</i></h2>
+    <p class="price-hint reveal">За <b>$25</b> на місяць<br>ти отримуєш:</p>
+
+    <div class="tg reveal">
+      <div class="tg-head"><div class="tg-ava"><img src="../img/ladybug.svg" alt=""></div><div><b>Blogministry</b><small>закритий клуб · 8 гілок</small></div></div>
+      <div class="tg-row"><span class="tg-ic">📜</span><div><b>Щоденний пророк</b><span>Великий розбір тижня: що змінилось у рілс</span></div><em>3</em></div>
+      <div class="tg-row"><span class="tg-ic">📚</span><div><b>Бібліотека</b><span>Урок: хук, який тримає перші 3 секунди</span></div></div>
+      <div class="tg-row"><span class="tg-ic">☕</span><div><b>Кабінет Алени</b><span>Подкаст: день 4 мого запуску з нуля</span></div><em>1</em></div>
+      <div class="tg-row"><span class="tg-ic">🩹</span><div><b>Лікарняне крило</b><span>Розберіть, будь ласка, мій сценарій!</span></div><em>5</em></div>
+      <div class="tg-row"><span class="tg-ic">🫖</span><div><b>Вітальня</b><span>Дівчата, хто сьогодні знімає?</span></div></div>
+      <img class="tg-stamp" src="../img/ladybug.svg" alt="">
+    </div>
+
+    <div class="acc reveal" id="branches">
+      <div class="acc-item open">
+        <button><h3>Щоденний пророк <span class="em">📜</span></h3><span class="sub">Тренди й новини Instagram щотижня</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>Це серце клубу. Раз на тиждень я виходжу з великим розбором: що змінилось в Instagram і TikTok, які формати зараз вірусні і що з цим робити саме тобі. А кожні 2–3 дні кидаю щось маленьке й корисне: свіжий тренд, ідею для рілс чи новину, яку всі пропустили</p>
+          <p>Найкраще те, що тобі більше не треба годинами гортати стрічку і читати сто суперечливих порад! Я вже все перевірила і відібрала за тебе</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button><h3>Бібліотека <span class="em">📚</span></h3><span class="sub">База коротких уроків зі зйомки, монтажу і сценаріїв</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>Коротко, по ділу і без води. Відкрила, подивилась 5 хвилин, пішла знімати. Сюди я складаю все, що сама використовую в роботі з клієнтами: як писати хуки, як знімати на телефон і як монтувати так, щоб відео дивились до кінця</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button><h3>Кабінет Алени <span class="em">☕</span></h3><span class="sub">Моя авторська гілка з подкастами і думками</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>Тут я показую все без фільтрів: як у 21 запускаю свій онлайн-бізнес з нуля, що спрацювало, що провалилось і що я змінюю по ходу. Ти бачиш реальну кухню, а не красиву картинку з готовим результатом</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button><h3>Лікарняне крило <span class="em">🩹</span></h3><span class="sub">Розбори твого контенту</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>«Та скільки можна, я 5 годин монтувала, сценарій по всіх канонах писала, а воно знову не працює!» Знайомо? Сюди ти кидаєш своє відео, карусель чи сценарій, і я разом з учасниками кажу чесно, що підправити</p>
+          <p>Тут лікують контент, який не дивляться, і ти більше не гадаєш, у чому проблема</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button><h3>Велика зала <span class="em">🕯️</span></h3><span class="sub">Регулярні прямі ефіри</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>Живі ефіри, де я відповідаю на ваші питання і розбираю блоги учасників просто наживо. Записи лишаються в клубі, тож дивишся, коли тобі зручно</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button><h3>Напівкровний Принц <span class="em">🖋️</span></h3><span class="sub">Бонусний модуль, якого немає навіть у курсі</span><i class="pm"></i></button>
+        <div class="acc-body"><div>
+          <p>Як знайти перших клієнтів без великого блогу, упакувати свої кейси і підняти чек. Це той самий старий підручник з нотатками на полях, який є лише в учасників Блогміністерства</p>
+        </div></div>
+      </div>
+      <div class="acc-item dark">
+        <span class="more-tag">а ще...</span>
+        <h3>Вітальня <span class="em">🫖</span></h3><span class="sub">Гілка для знайомств і живих розмов на будь-які теми</span>
+      </div>
+      <div class="acc-item dark">
+        <h3>Дошка оголошень <span class="em">🪶</span></h3><span class="sub">Пошук клієнтів, колаборацій, монтажерів і дизайнерів серед своїх</span>
+      </div>
+    </div>
+    <a class="btn join" href="#prices">Вступити в клуб</a>
+  </div>
+</section>
+
+<!-- ===== WHO FOR ===== -->
+<section class="who">
+  <div class="wrap">
+    <h2 class="h2 reveal"><i>Для кого цей клуб</i></h2>
+    <p class="lead reveal">Впізнаєш себе хоча б в одній картці? Тоді тобі до нас!</p>
+    <div class="stamps">
+      <div class="stamp s1 reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none" stroke="#8E6A2B" stroke-width="1.3" stroke-linecap="round"><circle cx="14" cy="23" r="8"/><circle cx="14" cy="23" r="3"/><path d="M22 23h20M36 23v6M31 23v4"/></svg>
+        <h3>Для тих, хто <i>тільки починає</i></h3>
+        <p>Хочеш працювати в SMM або вести свій блог, але щоразу відкриваєш YouTube, дивишся три відео з протилежними порадами і закриваєш, бо так і не зрозуміла, з чого почати</p>
+      </div>
+      <div class="stamp s2 reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none" stroke="#E6CD92" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="34" height="22" rx="3"/><circle cx="23" cy="25" r="7"/><circle cx="23" cy="25" r="3"/><path d="M15 14l3-5h10l3 5M34 18h2"/></svg>
+        <h3>Для блогерок і <i>контент-мейкерів</i></h3>
+        <p>Знімаєш регулярно, але кожного понеділка сидиш над порожнім контент-планом і не розумієш, що знімати цього тижня, щоб нарешті прийшли клієнти</p>
+      </div>
+      <div class="stamp s3 reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none" stroke="#5a3a10" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 22c-6-8-16-8-15-1 1 6 10 4 15 1zM23 22c6-8 16-8 15-1-1 6-10 4-15 1z"/><circle cx="23" cy="22" r="2.6"/><path d="M21 24l-5 14M25 24l5 14"/></svg>
+        <h3>Для <i>UGC-креаторок</i></h3>
+        <p>Знімаєш красиво і якісно, але хочеш, щоб бренди писали тобі самі, а не ти їм по сто разів без відповіді</p>
+      </div>
+      <div class="stamp s4 reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none" stroke="#6B1824" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M38 6C24 8 14 20 10 38M38 6c-2 10-8 18-18 22M30 9c-6 3-11 9-14 17"/><path d="M8 40l4-4"/></svg>
+        <h3>Для <i>SMM-спеціалістів</i></h3>
+        <p>Ведеш клієнтів і хочеш дізнаватись про тренди першою, щоб приходити до клієнта з готовим рішенням, а не з питанням «а що будемо знімати?»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews stripes">
+  <div class="wrap">
+    <h2 class="h2 reveal">Відгуки учениць і клієнтів</h2>
+    <div class="car reveal" data-car>
+      <div class="car-track">
+        <div class="car-slide"><div><div class="frame"><svg class="orn tl"><use href="#orn"/></svg><svg class="orn tr"><use href="#orn"/></svg><svg class="orn bl"><use href="#orn"/></svg><svg class="orn br"><use href="#orn"/></svg>
+          <div class="in damask"><img src="../cases/rev-results.jpg" alt="Перші результати учениці: +38 підписників у TikTok"></div></div>
+          <p class="cap">Перші результати учениці після навчання</p></div></div>
+        <div class="car-slide"><div><div class="frame"><svg class="orn tl"><use href="#orn"/></svg><svg class="orn tr"><use href="#orn"/></svg><svg class="orn bl"><use href="#orn"/></svg><svg class="orn br"><use href="#orn"/></svg>
+          <div class="in cream"><div class="msg"><div class="who-m"><i>A</i><div><b>Alina Hair</b><small>відгук після запуску курсу</small></div></div>Щодо першого запуску курсу ☺️ ти впоралася дуже добре, і з великим ентузіазмом, для мене найважливіше це швидкість 😀 Тож групу ми набрали, і це хороший результат ❤️<time>прочитано ✓✓</time></div></div></div>
+          <p class="cap">Повідомлення клієнтки, перекладене українською</p></div></div>
+        <div class="car-slide"><div><div class="frame"><svg class="orn tl"><use href="#orn"/></svg><svg class="orn tr"><use href="#orn"/></svg><svg class="orn bl"><use href="#orn"/></svg><svg class="orn br"><use href="#orn"/></svg>
+          <div class="in rose"><img src="../cases/rev-tiles.jpg" alt="72,4 тис. і 12,9 тис. переглядів у TikTok"></div></div>
+          <p class="cap">72 400+ і 12 900+ переглядів у TikTok</p></div></div>
+      </div>
+      <div class="car-nav"><button class="prev" aria-label="Назад"><svg viewBox="0 0 14 24"><path d="M12 2L2 12l10 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="dots"></div><button class="next" aria-label="Далі"><svg viewBox="0 0 14 24"><path d="M2 2l10 10L2 22" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about stripes">
+  <div class="wrap">
+    <p class="kick reveal">Who is</p>
+    <p class="name reveal">Alena Solovejko</p>
+    <div class="collage reveal">
+      <div class="pol p1"><img src="../img/hat.jpg" alt=""></div>
+      <div class="film"><img src="../img/me_open.jpg" alt=""><img src="../img/hero.jpg" alt=""><img src="../img/me_wink.jpg" alt=""></div>
+      <div class="main"><span class="tape"></span><img src="../img/me_wink.jpg" alt="Alena Solovejko"><span>директорка Блогвартсу</span></div>
+      <div class="pol p2"><img src="../img/foot.jpg" alt=""></div>
+      <img class="lb-s" src="../img/ladybug.svg" alt="">
+    </div>
+
+    <div class="letter reveal">
+      <div class="spiral"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="date">01.12.2026</span>
+      <h3>«Привіт, мій дорогий читачу!</h3>
+      <p>Мене звати Алена, і я в SMM уже 5+ років. Перші курси я купила в 15, працювати почала в 17, встигла попрацювати в агенціях, in-house і на своїх проектах, а в Празі роками вела клієнтів, які приходили до мене по сарафанному радіо.</p>
+      <p>Колись я вчилась з телефона по дорозі на роботу, бо комп'ютера просто не було. Цілий рік сиділа на злитих курсах, де ніхто не відповідав на мої питання, і саме тоді зрозуміла, як сильно бракує місця, де тобі пояснять, підтримають і не залишать саму.</p>
+      <p>Зараз мені 21. Я пишу стратегії, сценарії і роблю запуски, які принесли клієнтам 8M+ переглядів рілс і 50 000+ підписників, а паралельно запускаю свій онлайн-бізнес з нуля і чесно показую кожен крок.</p>
+      <p class="soul">Блогміністерство це місце,<br>яке я сама колись дуже шукала.</p>
+      <p class="big">Я створила його для тих, хто, як і я, обожнює постійно вчитися, хоче проявлятися і рости в усіх напрямах.</p>
+      <p class="big">Запрошую тебе стати частиною нашої великої родини!»</p>
+      <p class="sign">Алена</p>
+      <svg class="seal"><use href="#seal"/><image href="../img/ladybug.svg" x="42" y="38" width="36" height="42"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHAT IF ===== -->
+<section class="whatif">
+  <div class="wrap">
+    <h2 class="h2 reveal"><i>А що, якщо...?</i></h2>
+    <div class="car reveal" data-car>
+      <div class="car-track">
+        <div class="car-slide"><div class="page"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>«Я нічого не встигаю, куди мені ще клуб»</h3>
+          <p>Смішно, але саме тим, хто нічого не встигає, клуб потрібен найбільше. Ти витрачаєш години, щоб знайти ідею, розібратись у новому тренді чи зрозуміти, чому відео не набрало переглядів.</p>
+          <p>А тут <mark>я вже зробила це за тебе</mark>. Великий розбір читається за 10 хвилин, урок у бібліотеці триває 5, а на твоє питання в чаті відповідають, <mark>поки ти п'єш каву</mark>.</p>
+        </div></div>
+        <div class="car-slide"><div class="page"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>«Все це можна знайти безкоштовно в інтернеті»</h3>
+          <p>Можна! Але ти вже пробувала: один блогер каже знімати щодня, другий запевняє, що частота нічого не вирішує, третій продає курс про те, що рілс уже не працюють. У голові каша, а відео так і не знято.</p>
+          <p>У клубі <mark>я перевіряю кожну пораду на своїх і клієнтських проектах</mark> і даю тобі тільки те, що працює зараз, у твоїй ситуації.</p>
+        </div></div>
+        <div class="car-slide"><div class="page"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>«Я вже купувала курси, і нічого не змінилось»</h3>
+          <p>Курс закінчується, і ти лишаєшся сама зі своїми питаннями саме тоді, коли нарешті почала знімати. Я знаю це на собі, бо колись рік вчилась там, де мені ніхто не відповідав.</p>
+          <p>Клуб працює інакше: <mark>я поруч щотижня</mark>, а не чотири тижні і до побачення. Ти питаєш, коли виникає питання, а не тоді, коли вже все кинула.</p>
+        </div></div>
+        <div class="car-slide"><div class="page"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>«У мене маленький блог, мені ще рано»</h3>
+          <p>Найкращий момент прийти в клуб саме зараз, поки блог маленький. Зараз кожна помилка коштує дешево, а <mark>кожна правильна звичка закладається на роки</mark>.</p>
+          <p>Я покажу, що робити вже сьогодні, щоб потім не переробляти все з нуля, коли на тебе нарешті почнуть дивитись тисячі людей.</p>
+        </div></div>
+        <div class="car-slide"><div class="page"><div class="rings"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>«У мене специфічна ніша, мені не підійде»</h3>
+          <p>Я працювала з 10+ нішами: від перманентного макіяжу і лазерної епіляції до прокату преміум-авто і будівництва. І знаєш що? <mark>Механіка уваги однакова всюди</mark>.</p>
+          <p>Я покажу, як адаптувати будь-який тренд під твою нішу, а в розборах ти побачиш це на реальних прикладах інших учасників.</p>
+        </div></div>
+      </div>
+      <div class="car-nav"><button class="prev" aria-label="Назад"><svg viewBox="0 0 14 24"><path d="M12 2L2 12l10 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="dots"></div><button class="next" aria-label="Далі"><svg viewBox="0 0 14 24"><path d="M2 2l10 10L2 22" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="fit">
+  <div class="wrap">
+    <h2 class="reveal">Чи підійде мені клуб, якщо я не веду блог?</h2>
+    <p class="reveal">Звісно! Тут ти знайдеш людей, які теж хочуть розвиватися і заробляти на своїх знаннях. Можна вчитися SMM з нуля, щоб працювати з клієнтами, стежити за трендами для свого бізнесу або просто бути в середовищі, де всі ростуть, а не скаржаться.</p>
+  </div>
+</section>
+
+<!-- ===== PRICES ===== -->
+<section class="prices" id="prices">
+  <div class="wrap">
+    <h2 class="h2 reveal"><i>Тарифи</i></h2>
+    <div class="plans">
+      <div class="plan reveal">
+        <div class="ph"><img src="../img/hat.jpg" alt="" style="object-position:50% 30%"><b>1 місяць</b></div>
+        <p class="desc"><b>Повний доступ до всіх гілок клубу</b> з щомісячним продовженням<small>(скасувати можна будь-коли)</small></p>
+        <p class="sum">$25</p>
+        <a class="btn join" href="https://ig.me/m/aleneasolovejko">Вступити в клуб</a>
+      </div>
+      <div class="plan reveal">
+        <div class="ph"><img src="../img/hero.jpg" alt="" style="object-position:50% 20%"><b>3 місяці</b></div>
+        <p class="desc"><b>Повний доступ до всіх гілок клубу</b> з продовженням раз на 3 місяці<small>(скасувати можна будь-коли)</small></p>
+        <p class="sum">$69</p><p class="per">$23 на місяць</p>
+        <a class="btn join" href="https://ig.me/m/aleneasolovejko">Вступити в клуб</a>
+      </div>
+      <div class="plan reveal">
+        <div class="ph"><img src="../img/foot.jpg" alt="" style="object-position:50% 70%"><b>6 місяців</b></div>
+        <p class="desc"><b>Повний доступ до всіх гілок клубу</b> з продовженням раз на 6 місяців<small>(скасувати можна будь-коли)</small></p>
+        <p class="sum">$129</p><p class="per">$21,5 на місяць</p>
+        <a class="btn join" href="https://ig.me/m/aleneasolovejko">Вступити в клуб</a>
+      </div>
+      <div class="plan best reveal">
+        <div class="ph"><img src="../img/me_open.jpg" alt="" style="object-position:50% 22%"><b>12 місяців</b></div>
+        <p class="desc"><b>Повний доступ до клубу</b><br>на цілий рік</p>
+        <p class="sum">$229</p><p class="per">$19 на місяць</p>
+        <div class="bwrap"><a class="btn join" href="https://ig.me/m/aleneasolovejko">Вступити в клуб</a><span class="save">економія $71</span></div>
+      </div>
+    </div>
+    <p class="foot reveal">Клуб працює <b>у форматі підписки</b>, яку можна скасувати в будь-який момент. Вступаючи в клуб, ти одразу отримуєш доступ до всіх матеріалів за весь час.<br><br><b>Перейти на річну підписку можна будь-коли!</b></p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq">
+  <div class="wrap">
+    <h2 class="h2 reveal">FAQ</h2>
+    <div class="acc reveal">
+      <div class="acc-item"><button><h3>Де проходить клуб і що потрібно, щоб брати участь?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Клуб живе в Telegram: це закрита група, розділена на тематичні гілки. Все, що тобі потрібно, це Telegram на телефоні, планшеті чи комп'ютері</p></div></div></div>
+      <div class="acc-item"><button><h3>Як я потраплю всередину після оплати?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Натискаєш «Вступити в клуб» і пишеш мені в директ слово «КЛУБ». Я надсилаю реквізити, а одразу після оплати ти отримуєш посилання в закриту групу</p></div></div></div>
+      <div class="acc-item"><button><h3>Підписка продовжується сама? Як її скасувати?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Ні, сама нічого не списується. Перед кінцем оплаченого періоду я тобі нагадаю, і ти сама вирішуєш, чи лишатися. Не продовжила, значить, підписка скасована</p></div></div></div>
+      <div class="acc-item"><button><h3>Чи можна перейти на інший тариф?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Так, у будь-який момент. Якщо вирішиш лишитися надовго, вигідніше перейти на довший тариф: так місяць у клубі виходить дешевше</p></div></div></div>
+      <div class="acc-item"><button><h3>Я живу не в Україні. Мені підійде?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Так! Клуб повністю онлайн, тож неважливо, де ти: в Україні, Чехії чи на іншому кінці світу</p></div></div></div>
+      <div class="acc-item"><button><h3>Якою мовою все всередині?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Увесь контент клубу українською</p></div></div></div>
+      <div class="acc-item"><button><h3>Я тільки починаю і зовсім не розбираюсь. Мені буде складно?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Ні. Я пояснюю простими словами і на прикладах, без маркетингових термінів, які треба гуглити. А якщо щось незрозуміло, просто питаєш у чаті, і тобі допоможуть</p></div></div></div>
+      <div class="acc-item"><button><h3>А якщо в мене вузька, специфічна ніша?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Клуб підходить і тим, хто продає себе, і тим, хто продає товар чи послугу навіть у дуже вузькій ніші. Ми розбираємо, як будувати особистий бренд навколо своєї справи, а не тільки навколо блогу</p></div></div></div>
+      <div class="acc-item"><button><h3>Чим клуб відрізняється від Блогвартсу?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Блогвартс це курс: системне навчання з початком і кінцем, де ми крок за кроком будуємо твій блог. Блогміністерство це постійне середовище, де ти щотижня отримуєш свіжі тренди, розбори і підтримку, поки вже ведеш блог</p></div></div></div>
+      <div class="acc-item"><button><h3>Що робити, якщо виникнуть складнощі з оплатою чи доступом?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Пиши мені в директ, я допоможу з оплатою, доступом і будь-якими технічними питаннями. Сама з проблемою ти не лишишся</p></div></div></div>
+      <div class="acc-item"><button><h3>Чи можна подарувати доступ іншій людині?</h3><i class="pm"></i></button><div class="acc-body"><div><p>Так! Напиши мені в директ, і я оформлю підписку в подарунок подрузі, колезі чи близькій людині</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL ===== -->
+<section class="final stripes">
+  <div class="wrap">
+    <img class="lbbig reveal" src="../img/ladybug.svg" alt="">
+    <blockquote class="reveal">Я люблю казати, що блог росте не від одного вірусного відео, а <mark>від маленьких кроків, які ти робиш щотижня</mark>, навіть коли здається, що ніхто не дивиться</blockquote>
+    <p class="small reveal">Якщо ти дочитала до цього моменту, значить, ти вже готова робити ці кроки. Залишилось тільки не робити їх самій</p>
+    <div class="final-pol reveal"><img src="../img/me_open.jpg" alt=""><svg class="seal2"><use href="#seal"/><image href="../img/ladybug.svg" x="42" y="38" width="36" height="42"/></svg></div>
+  </div>
+  <div class="closing">
+    <div class="wrap">
+      <h2 class="reveal">А <mark>клуб це місце, яке стане тобі опорою</mark> і підтримкою на цьому шляху!</h2>
+      <a class="btn gold join" href="#prices">Вступити в клуб</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="line"></div>
+  <p class="brand">Blogministry</p>
+  <p>Закритий клуб Alena Solovejko</p>
+  <p><a href="https://instagram.com/aleneasolovejko">Instagram @aleneasolovejko</a> · <a href="../">Блогвартс</a></p>
+  <p style="opacity:.6;margin-top:8px">© 2026 Alena Solovejko</p>
+</footer>
+
+<script>
+// no hanging short words at line ends
+(function(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)?2:1});
+const re=/(^|[\s(«])([А-Яа-яІіЇїЄєҐґA-Za-z'’]{1,2}|\$?\d{1,2}) (?=\S)/g;let n;
+while(n=w.nextNode()){n.nodeValue=n.nodeValue.replace(re,'$1$2\u00A0').replace(re,'$1$2\u00A0')}})();
+// accordions
+document.querySelectorAll('.acc-item > button').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const it=b.parentElement, acc=it.parentElement, was=it.classList.contains('open');
+    acc.querySelectorAll('.acc-item.open').forEach(x=>x.classList.remove('open'));
+    if(!was) it.classList.add('open');
+  });
+});
+// carousels
+document.querySelectorAll('[data-car]').forEach(c=>{
+  const tr=c.querySelector('.car-track'), sl=[...tr.children], dots=c.querySelector('.dots');
+  sl.forEach(()=>dots.appendChild(document.createElement('i')));
+  const ds=[...dots.children];
+  const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+  const upd=()=>ds.forEach((d,i)=>d.classList.toggle('on',i===cur()));
+  const go=i=>tr.scrollTo({left:((i+sl.length)%sl.length)*tr.clientWidth,behavior:'smooth'});
+  c.querySelector('.prev').onclick=()=>go(cur()-1);
+  c.querySelector('.next').onclick=()=>go(cur()+1);
+  tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+  upd();
+});
+// video tour (put the file into blogministry/tour.mp4)
+const vm=document.getElementById('vmodal'), vb=document.getElementById('vbox');
+document.getElementById('playBtn').onclick=()=>{
+  vb.innerHTML='';
+  const v=document.createElement('video');
+  v.src='tour.mp4'; v.controls=true; v.playsInline=true; v.autoplay=true;
+  v.onerror=()=>{vb.innerHTML='<div class="soon"><h3>Зовсім скоро!</h3>Відео-екскурсія по клубу вже монтується. А поки можеш прочитати все нижче</div>'};
+  vb.appendChild(v); vm.classList.add('on');
+};
+const closeV=()=>{vm.classList.remove('on'); vb.innerHTML=''};
+document.getElementById('vclose').onclick=closeV;
+vm.addEventListener('click',e=>{if(e.target===vm) closeV()});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
