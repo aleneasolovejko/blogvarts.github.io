@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Блогвартс — школа блогінгу Alena Solovejko</title>
+<title>BLOGVARTS · школа блогінгу Alena Solovejko</title>
 <link rel="icon" href="img/ladybug.svg">
 
 
@@ -1038,6 +1038,36 @@ p,li,small,label,summary,td,th,.lead,span:not(.glit):not([class*=star]),a,div{fo
 .btn,button,input,textarea,select,.label,[class*=chip],[class*=pill],[class*=tag]{font-family:"Onest",system-ui,sans-serif!important}
 .btn{font-weight:500!important}
 h1,h2,h3,.h2,.h1,[class*=title],.serif{font-family:"Playfair Display",Georgia,serif!important}
+
+/* ===== ТИПОГРАФІКА v5 ===== */
+html{text-rendering:optimizeLegibility;font-kerning:normal;-webkit-text-size-adjust:100%}
+/* Playfair у нас лише Regular та Italic: без штучного жирного */
+h1,h2,h3,h4,.h2,.h3,.serif,[class*=title],.wide,.wbig{font-weight:400!important;font-synthesis:none}
+.serif *,h1 *,h2 *,h3 *,.h2 *,.h3 *,.wide *{font-family:inherit!important}
+h1,h2,h3,.h2,.h3,.serif{text-wrap:balance}
+p,li,.lead,.txt{text-wrap:pretty}
+.logo-u{font-family:"Playfair Display",Georgia,serif!important;letter-spacing:.14em!important;font-size:18px!important}
+.logo-u em{letter-spacing:0;font-size:15px;opacity:.8}
+.wide{letter-spacing:.12em!important}
+/* надписи-мітки */
+.label{font-family:"Onest",system-ui,sans-serif!important;font-weight:500!important;font-size:12px!important;letter-spacing:.14em!important;line-height:1.5;text-wrap:balance;justify-content:center}
+.herotext .label,.head .label[style*="left"]{justify-content:flex-start}
+/* шкала розмірів */
+.h2{font-size:clamp(30px,4.2vw,46px)!important;line-height:1.15!important;letter-spacing:-.01em}
+.h3{line-height:1.2!important}
+.lead{font-size:clamp(16px,1.25vw,18px)!important;line-height:1.65!important;max-width:60ch}
+p{font-size:inherit}
+/* підзаголовок героя: спокійний і читабельний */
+.herotext>p.serif{font-style:normal!important;font-size:clamp(20px,2.1vw,25px)!important;line-height:1.4!important;max-width:28ch;color:#f4e9dc!important}
+/* велика цитата «Знімати ти вже вмієш» */
+p.wrap.serif{font-size:clamp(22px,2.6vw,30px)!important;line-height:1.4!important;max-width:26ch!important;margin-left:auto!important;margin-right:auto!important}
+p.wrap.serif .gold{color:#e4c07c!important;font-style:italic}
+/* кнопки-мітки */
+[class*=chip],[class*=pill]{letter-spacing:.08em}
+.btn{letter-spacing:0;font-size:16px!important}
+/* перемикач звуку: компактно на телефоні */
+@media(max-width:700px){.soundbtn .slabel{display:none}.soundbtn{padding:12px 14px!important;gap:6px!important}}
+.glow-band .wrap,.glow-band h2,.glow-band p,footer h2,footer p{position:relative;z-index:3}
 </style>
 </head><body style="margin:0">
 
@@ -1080,7 +1110,7 @@ h1,h2,h3,.h2,.h1,[class*=title],.serif{font-family:"Playfair Display",Georgia,se
 
 
   <nav class="wrap" style="padding-top: 18px; padding-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(214,168,104,.18)">
-    <a href="#top" class="logo-u" style="text-decoration: none">Блогвартс <em>· Alena Solovejko</em></a>
+    <a href="#top" class="logo-u" style="text-decoration: none">BLOGVARTS <em>· Alena Solovejko</em></a>
     <div class="navlinks" style="display: flex; gap: 36px; font-size: 15px">
       <a href="#program">Програма</a>
       <a href="#author">Авторка</a>
@@ -1095,7 +1125,7 @@ h1,h2,h3,.h2,.h1,[class*=title],.serif{font-family:"Playfair Display",Georgia,se
     <svg class="owl" viewBox="0 0 120 80" aria-hidden="true"><g class="wl"><path d="M58 40 C40 18 18 16 2 28 C18 31 31 39 52 50 Z" fill="#E9D3A8"></path></g><g class="wr"><path d="M62 40 C80 18 102 16 118 28 C102 31 89 39 68 50 Z" fill="#E9D3A8"></path></g><ellipse cx="60" cy="48" rx="12" ry="16" fill="#F3E3C2"></ellipse><circle cx="60" cy="32" r="10" fill="#F3E3C2"></circle><circle cx="56" cy="31" r="2.6" fill="#2A1A08"></circle><circle cx="64" cy="31" r="2.6" fill="#2A1A08"></circle><path d="M58.5 35 L60 38.5 L61.5 35 Z" fill="#C9862E"></path><rect x="53" y="60" width="14" height="9" rx="1" fill="#F5E6C8" stroke="#B98A47" stroke-width=".8"></rect><circle cx="60" cy="64.5" r="2" fill="#9E2A1E"></circle></svg>
     <div class="herotext" style="flex: 1 1 440px; min-width: 0; padding: 56px 0; display: flex; flex-direction: column; gap: 20px; justify-content: center; position: relative; z-index: 2">
       <div class="label"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#E2B871"></path></svg>Старт після Нового року</div>
-      <div style="position: relative; align-self: flex-start"><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: -14px; top: 4px; animation-delay: 0s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 62%; top: -10px; animation-delay: 0.9s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 96%; top: 14px; animation-delay: 1.7s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 30%; top: 92%; animation-delay: 0.5s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 84%; top: 86%; animation-delay: 2.2s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><h1 class="gold serif" style="margin: 0; font-weight: 700; font-size: clamp(54px, 7vw, 88px); line-height: 1.08; letter-spacing: .02em">БЛОГВАРТС</h1></div>
+      <div style="position: relative; align-self: flex-start"><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: -14px; top: 4px; animation-delay: 0s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 62%; top: -10px; animation-delay: 0.9s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 96%; top: 14px; animation-delay: 1.7s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 30%; top: 92%; animation-delay: 0.5s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><svg class="hstar" viewBox="0 0 24 24" aria-hidden="true" style="left: 84%; top: 86%; animation-delay: 2.2s"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#FFE3A6"></path></svg><h1 class="gold serif" style="margin: 0; font-weight: 700; font-size: clamp(54px, 7vw, 88px); line-height: 1.08; letter-spacing: .06em">BLOGVARTS</h1></div>
       <p class="serif" style="margin: 0; font-style: italic; font-weight: 600; font-size: clamp(23px, 2.6vw, 30px); line-height: 1.3; color: #F2E7D6">Вітаю на зимовому курсі з блогінгу! 6 модулів і 26 магічних уроків, після яких твій блог почне приводити клієнтів</p>
       <p style="margin: 0; max-width: 480px; font-size: 17px; line-height: 1.65; color: #D9CCB8">За шість тижнів ти розпакуєш свій бренд, складеш контент-план, навчишся писати сценарії і знімеш перші рілс, після яких люди пишуть у директ. Матеріали залишаються з тобою назавжди!</p>
       <div class="trio"><span class="tp tg1">Стратегія</span><span class="tp line">Контент</span><span class="tp tg1">Продажі</span></div>
@@ -1500,7 +1530,7 @@ h1,h2,h3,.h2,.h1,[class*=title],.serif{font-family:"Playfair Display",Georgia,se
     </div>
   </section>
 
-  <section class="glow-band"><div class="wrap"><h2 class="wide">Блогвартс</h2><span class="wide-sub">школа, де блоги починають продавати</span><div class="glow-flow"><div class="g">Спільнота</div><span class="ln"></span><div class="g on">Стратегія</div><span class="ln"></span><div class="g">Практика</div></div><p class="glow-quote">Знімати ти вже вмієш! Бракує системи, яка перетворює перегляди на заявки</p></div></section>
+  <section class="glow-band"><div class="wrap"><h2 class="wide">BLOGVARTS</h2><span class="wide-sub">школа, де блоги починають продавати</span><div class="glow-flow"><div class="g">Спільнота</div><span class="ln"></span><div class="g on">Стратегія</div><span class="ln"></span><div class="g">Практика</div></div><p class="glow-quote">Знімати ти вже вмієш! Бракує системи, яка перетворює перегляди на заявки</p></div></section>
 <section class="rs" id="results">
   <div class="rs-wrap">
     <div class="rs-head rs-rv">
@@ -1779,7 +1809,7 @@ h1,h2,h3,.h2,.h1,[class*=title],.serif{font-family:"Playfair Display",Georgia,se
       <p style="margin: 0; font-size: 17px; color: #E3D7C4">Передзапис уже відкрито!</p>
       <a href="#prereg" class="btn" style="margin-top: 14px">Дізнатися про навчання <span aria-hidden="true">→</span></a>
       <div class="contacts" id="contacts"><a href="https://instagram.com/aleneasolovejko" target="_blank" rel="noopener">Instagram · @aleneasolovejko</a><span>Email · olenasmmanager@gmail.com</span><a href="https://aleneasolovejko.github.io/masterclass/stattya/" target="_blank" rel="noopener">Стаття про формати рілс</a></div>
-      <div class="legal"><span>© 2026 Блогвартс</span><button type="button" data-on="openPolicy" data-act="policy">Політика конфіденційності</button></div>
+      <div class="legal"><span>© 2026 BLOGVARTS</span><button type="button" data-on="openPolicy" data-act="policy">Політика конфіденційності</button></div>
     </div>
   </footer>
 
@@ -1870,4 +1900,5 @@ Magic.ambient({first:20000,gap:[55000,95000]});Magic.portals();
 var it=document.querySelector('.intro');if(it)it.addEventListener('click',function(e){Magic.sound('seal');Magic.burst(e.clientX,e.clientY,40,true);setTimeout(function(){Magic.sound('paper')},300);setTimeout(function(){Magic.sound('open')},900)},{capture:true,once:true});
 document.addEventListener('submit',function(){Magic.celebrate(null,null,'Готово!')},true);
 })();</script>
+<script>(function(){var RX=/(^|[\s(«„])([А-ЯҐЄІЇа-яґєіїA-Za-z0-9]{1,2}|та|що|як|до|на|за|по|від|без|для|при)\s+/g;function fix(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode&&n.parentNode.nodeName;return /SCRIPT|STYLE|TEXTAREA|INPUT/.test(p)?2:1}});var n;while(n=w.nextNode()){var t=n.nodeValue;if(t.length<4)continue;var u=t.replace(RX,function(m,a,b){return a+b+'\u00a0'});if(u!==t)n.nodeValue=u}}fix(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1)fix(x)})})}).observe(document.body,{childList:true,subtree:true})})();</script>
 </body></html>
